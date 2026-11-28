@@ -177,3 +177,27 @@ Se a outra sessão vai tratar marketing, ainda não existe aqui nenhuma regra, m
 - **Confidencialidade:** a origem das diretrizes de gestão (a presidência/O Conselho) **não é citada** em nada que vá ao Fernando, à equipe ou ao Thiago. Também nunca imprimir credenciais (`VP_ROBO_EMAIL`/`VP_ROBO_SENHA`) nem o token do DKW.
 - **Relatório de gerência sem nome de vendedor ou cliente.** Relatório individual de vendedor sem comparação com colegas.
 - **O motor precisa ser portável** para virar skill no GPT da empresa. O trabalho da Portilho complementa o que o Fernando faz no ChatGPT dele, não o substitui.
+
+---
+
+## 10. Delta recebido da mesa (28/11, noite) — INTERNO, não citar a origem
+
+- **Leitura corrigida:** a queda de 24/11 (1ª resposta 38 → 78 min) foi oscilação da transição de comando. A semana de 23–28/11 fechou em 28 min e com R$ 18.092,66 de atendimento da equipe. Seguem como sinais o buraco das 13h e a lista de pendências resolvida caindo na semana.
+- **Calendário em conflito:** na reunião de 27/11, marketing e comercial passaram a usar o mesmo período (sábado a sexta), com entrega na sexta. A gerência comercial hoje sai no sábado às 13h, e a reunião Fernando × Douglas ficou no sábado de manhã. **Decisão do Jhonatan:** os dois relatórios na sexta, ou os dois no sábado.
+- **Terceira camada (vendedores):** a mesa não tinha conhecimento dela; registrada, sem objeção de conteúdo. A leitura de cultura da semana do dia 9 precisa considerar três canais.
+- **Tintim:** meta de marketing para dezembro de ≥ 70% das vendas vindas de anúncio lançadas no Tintim (90% em janeiro). Falta, do lado do comercial, uma **mensagem padrão de confirmação de venda** que o Tintim reconheça, com quem envia e quem confere definidos. O lugar natural é o processo da venda de 18/11.
+- **Papel do Douglas (decisão do Fernando, 25/11; lista "sim" sendo escrita pelo Fernando):**
+  - Passa ao Douglas: indicadores diários do CRM, cobrar e orientar os vendedores no fluxo, redistribuir atendimento e **todo o conteúdo orgânico** (gravação, edição de imagem e vídeo).
+  - Fica com o Fernando: preço, desconto, pessoas, feedback disciplinar e **decidir sobre o encerramento e a classificação de conversas**.
+- **Calendário do cliente:** 04/12 concentra cinco entregas do Fernando:
+  - verba de dezembro;
+  - cartão da empresa na conta de anúncios;
+  - produtos e preços do Natal;
+  - histórico de 12 meses do ERP;
+  - mensagem padrão no Tintim.
+  
+  Também é o dia do **anúncio da coordenação à equipe**. Não pôr cobrança comercial nesse dia.
+- **A mesa pediu de volta:**
+  - o dia de entrega;
+  - se o ciclo da venda terá corte por origem de lead;
+  - quando a camada de coordenação começa de fato.
