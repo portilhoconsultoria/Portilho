@@ -157,5 +157,51 @@
   "coorte_vendas": 21,
   "coorte_aberto": 79,
   "nota": "lida em 24/11 08h54 (semanal atrasada); 20/11 feriado sem atendimento, fora do relógio do TPR (sem a correção, mediana 93 min); carteira fim = diário de 19/11; coorte lida 3 dias após a semana; sábado inteiro; perdas_sem_retorno revisadas à mão"
+ },
+ "2026-11-23": {
+  "n": 6,
+  "atendimentos_novos": 259,
+  "encerramentos": 281,
+  "por_acoes": 279,
+  "incognita": 67,
+  "vendas_ok": 86,
+  "valor_vendas": 36793.25,
+  "valor_vendas_dono": 18700.59,
+  "perdas": 98,
+  "perdas_com_motivo": 98,
+  "perdas_sem_retorno": 58,
+  "tpr_mediana_min": 27.7,
+  "tpr_p90_min": 162.4,
+  "tpr_sem_resposta": 64,
+  "tpr_sem_resposta_fora_rodizio": 30,
+  "tr_mediana_min": 4.5,
+  "agendamentos_criados": 29,
+  "agendamentos_enviados": 36,
+  "fu2_com_agenda_sexta": [
+   8,
+   17
+  ],
+  "fu1_com_agenda_sexta": [
+   9,
+   24
+  ],
+  "notas": 103,
+  "notas_com_data": 6,
+  "tags_iniciados": 258,
+  "tags_com_tipo": 83,
+  "carteira_ativa_fim": 246,
+  "entrada_rodizio": {
+   "Carine": 100,
+   "Edimar": 79,
+   "Jaqueline": 35,
+   "Douglas": 17,
+   "Fernando": 26,
+   "Luana": 2
+  },
+  "coorte_vendas": 49,
+  "coorte_aberto": 150,
+  "a1_lista_media_pct": 40,
+  "excecoes_coordenador_pct": 98,
+  "nota": "sábado lido até 12h37; a partir desta semana: gerência nº 1 ao Fernando (sem nomes) e esta versão por vendedor para a coordenação (Douglas)"
  }
 }
