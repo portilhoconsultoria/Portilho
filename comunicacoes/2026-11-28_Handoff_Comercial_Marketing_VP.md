@@ -201,3 +201,16 @@ Se a outra sessão vai tratar marketing, ainda não existe aqui nenhuma regra, m
   - o dia de entrega;
   - se o ciclo da venda terá corte por origem de lead;
   - quando a camada de coordenação começa de fato.
+
+## 11. Decisões do Jhonatan em 28/11 (depois do delta)
+
+- **Relatório semanal na sexta, período sábado a sexta** (igual ao marketing). A tarefa `trig_01GUosw1Wr5VS7siQMY47WR3` foi remarcada para **sexta às 19h41 BRT**; a primeira é em **04/12**.
+- **Ciclo da venda aprovado**, no semanal (gerência e coordenação) e em um relatório **mensal**. O de novembro sai em **01/12**. Vem com **corte por origem do lead**: anúncio (coluna Meta ou prévia de anúncio na conversa), Instagram e WhatsApp direto.
+- **Tintim (sugestão aceita):**
+  - o vendedor envia a mensagem padrão ao confirmar a venda (processo de 18/11);
+  - o diário mede "venda ganha com mensagem padrão";
+  - a ausência da mensagem vira pendência, que o Douglas confere;
+  - o texto sai do Fernando com o gestor de tráfego em 04/12.
+- **Camadas de coordenação e de vendedores começam em 07/12**, depois do anúncio de 04/12, e só com a aprovação do Fernando.
+- **04/12 sem cobrança comercial.**
+- **Classificação de conversa com o Fernando:** a coordenação passa os casos a ele, não cobra.
