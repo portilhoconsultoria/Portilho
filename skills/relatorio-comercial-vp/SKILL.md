@@ -124,6 +124,20 @@ Expediente: **segunda a sexta, 08:00–18:00**. Sábado não publicado — fica 
 
 ---
 
+## 4-999. MEMÓRIA DA ANÁLISE — não reanalisar do zero (Jhonatan, 28/11/2026)
+
+Toda análise que gasta leitura (conversas de "onde travou", vendas, ciclo, semanal) fica guardada em dois lugares, no mesmo commit do relatório:
+1. **Dados derivados** em `relatorios/dados/`:
+   - diário: copiar o `conversas.json` da coleta para `relatorios/dados/dia_AAAA-MM-DD/`;
+   - semanal: `semana.json`, `gerencia.json`, `encerramentos_semana.json` e os `conversas_*.json` dos dias, em `relatorios/dados/semana_<inicio>/`.
+   
+   As mensagens brutas NÃO ficam guardadas (peso e conteúdo de clientes).
+2. **Conclusões no vault:**
+   - semanal: página `wiki/entities/verdes-analise-semana-<inicio>.md`, com números de fechamento, conclusões da leitura, decisões, hipóteses a testar e como reaproveitar (modelo: semana de 23/11);
+   - diário: acrescentar 2–3 linhas de conclusão na página da semana em curso.
+
+Antes de analisar uma semana nova, ler a página da semana anterior (hipóteses a testar). Para refazer um relatório já feito, usar `relatorios/dados/` e a página do vault, sem coletar de novo.
+
 ## 5-000. DECISÕES DE 24/11/2026 (Jhonatan, sessão nova)
 
 - **Retorno dos vendedores** = nota no card começando com "Retorno:" — o relatório lê e soma.
