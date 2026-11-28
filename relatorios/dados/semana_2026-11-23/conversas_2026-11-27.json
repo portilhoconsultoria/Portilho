@@ -1,0 +1,1104 @@
+{
+ "dia": "2026-11-27",
+ "definicao": "Leitura das conversas dos cards movidos no dia (decisões da reunião de 18/11/2026). Só leitura dos arquivos da coleta.",
+ "vendas_ganhas": {
+  "itens": [
+   {
+    "card": 10067416,
+    "vendedor": "Carine",
+    "cliente": "Débora",
+    "telefone": "5542999869682",
+    "categoria": "BUQUES",
+    "valor": "230.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 0.9,
+    "ciclo_dias": 0.0,
+    "inicio": "27/11 17:01",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": false,
+    "comprovante_cliente": false,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 11
+   },
+   {
+    "card": 10056938,
+    "vendedor": "Carine",
+    "cliente": "Rei Do Gás",
+    "telefone": "5542998213341",
+    "categoria": "BUQUES",
+    "valor": "268.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 5.7,
+    "ciclo_dias": 0.2,
+    "inicio": "27/11 12:08",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": true,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 95
+   },
+   {
+    "card": 10067430,
+    "vendedor": "Carine",
+    "cliente": "Sabrina Coltro Musial",
+    "telefone": "5542998228921",
+    "categoria": "BUQUES",
+    "valor": "150.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 7.9,
+    "ciclo_dias": 0.3,
+    "inicio": "27/11 09:24",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": true,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 91
+   },
+   {
+    "card": 10065480,
+    "vendedor": "Carine",
+    "cliente": "Eduardo",
+    "telefone": "5542998318972",
+    "categoria": "BUQUES",
+    "valor": "69.94",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 1.3,
+    "ciclo_dias": 0.1,
+    "inicio": "27/11 15:59",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": true,
+    "pix_enviado": true,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": true,
+    "mensagens_lidas": 169
+   },
+   {
+    "card": 7859893,
+    "vendedor": "Carine",
+    "cliente": "Flávia",
+    "telefone": "5542999236952",
+    "categoria": "BUQUES",
+    "valor": "60.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 5.4,
+    "ciclo_dias": 0.2,
+    "inicio": "27/11 11:29",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": true,
+    "pix_enviado": true,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": true,
+    "mensagens_lidas": 34
+   },
+   {
+    "card": 10063267,
+    "vendedor": "Carine",
+    "cliente": "Ines Gach",
+    "telefone": "5542984114079",
+    "categoria": "FORRAÇÃO",
+    "valor": "200.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 1.3,
+    "ciclo_dias": 0.1,
+    "inicio": "27/11 15:03",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": false,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 32
+   },
+   {
+    "card": 10063788,
+    "vendedor": "Carine",
+    "cliente": "luis henrique de assis",
+    "telefone": "5542991455972",
+    "categoria": "BUQUES",
+    "valor": "100.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 6.1,
+    "ciclo_dias": 0.3,
+    "inicio": "27/11 09:38",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": true,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 51
+   },
+   {
+    "card": 10061071,
+    "vendedor": "Edimar",
+    "cliente": "Ronaldo Gnatkowski",
+    "telefone": "5542999583230",
+    "categoria": "sem tag de tipo",
+    "valor": "469.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 1.0,
+    "ciclo_dias": 0.0,
+    "inicio": "27/11 14:15",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": true,
+    "pix_enviado": false,
+    "comprovante_cliente": false,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 34
+   },
+   {
+    "card": 10043988,
+    "vendedor": "Carine",
+    "cliente": "Paulo Andrade",
+    "telefone": "5542999468527",
+    "categoria": "BUQUES",
+    "valor": "100.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 5.0,
+    "ciclo_dias": 0.2,
+    "inicio": "27/11 09:48",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": false,
+    "comprovante_cliente": false,
+    "vai_pagar_na_loja": true,
+    "mensagens_lidas": 23
+   },
+   {
+    "card": 10043594,
+    "vendedor": "Carine",
+    "cliente": "luis henrique de assis",
+    "telefone": "5542991455972",
+    "categoria": "BUQUES",
+    "valor": "100.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 4.7,
+    "ciclo_dias": 0.2,
+    "inicio": "27/11 09:38",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": true,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 51
+   },
+   {
+    "card": 10044858,
+    "vendedor": "Carine",
+    "cliente": "lucas",
+    "telefone": "554299629136",
+    "categoria": "BUQUES",
+    "valor": "100.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 4.3,
+    "ciclo_dias": 0.2,
+    "inicio": "27/11 10:07",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": true,
+    "pix_enviado": true,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": true,
+    "mensagens_lidas": 46
+   },
+   {
+    "card": 10040589,
+    "vendedor": "Carine",
+    "cliente": "Sabrina",
+    "telefone": "5542999099361",
+    "categoria": "BUQUES",
+    "valor": "30.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 4.3,
+    "ciclo_dias": 0.2,
+    "inicio": "27/11 08:16",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": false,
+    "comprovante_cliente": false,
+    "vai_pagar_na_loja": true,
+    "mensagens_lidas": 11
+   },
+   {
+    "card": 10051439,
+    "vendedor": "Carine",
+    "cliente": "Patricia",
+    "telefone": "5542998197369",
+    "categoria": "BUQUES",
+    "valor": "65.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 97.8,
+    "ciclo_dias": 4.1,
+    "inicio": "23/11 10:45",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": true,
+    "pix_enviado": true,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 73
+   },
+   {
+    "card": 10007313,
+    "vendedor": "Jaqueline",
+    "cliente": "Adaylthon",
+    "telefone": "5542999808174",
+    "categoria": "FLOR DE PRESENTE",
+    "valor": "45.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 24.1,
+    "ciclo_dias": 1.0,
+    "inicio": "26/11 11:27",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": false,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 114
+   },
+   {
+    "card": 9944363,
+    "vendedor": "Fernando",
+    "cliente": "Wagener Cliente Grama",
+    "telefone": "5542999220919",
+    "categoria": "GRAMA",
+    "valor": "500.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 51.1,
+    "ciclo_dias": 2.1,
+    "inicio": "25/11 08:24",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": true,
+    "pedido_citado": true,
+    "pix_enviado": true,
+    "comprovante_cliente": false,
+    "vai_pagar_na_loja": true,
+    "mensagens_lidas": 282
+   },
+   {
+    "card": 9819760,
+    "vendedor": "Jaqueline",
+    "cliente": "❤️Tamy Ramos❤️",
+    "telefone": "5542984446653",
+    "categoria": "TERRA / SUBSTRATO",
+    "valor": null,
+    "notas": [
+     {
+      "em": "24/11 10:14",
+      "autor": "Jaqueline",
+      "texto": "reativação de mensagem !"
+     },
+     {
+      "em": "27/11 11:21",
+      "autor": "Jaqueline",
+      "texto": "clt veio ate a loja,"
+     }
+    ],
+    "ligacao_anotada": false,
+    "ciclo_horas": 165.0,
+    "ciclo_dias": 6.9,
+    "inicio": "20/11 14:21",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": false,
+    "comprovante_cliente": false,
+    "vai_pagar_na_loja": true,
+    "mensagens_lidas": 74
+   },
+   {
+    "card": 10043056,
+    "vendedor": "Carine",
+    "cliente": "Sabrina Coltro Musial",
+    "telefone": "5542998228921",
+    "categoria": "BUQUES",
+    "valor": "150.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 1.9,
+    "ciclo_dias": 0.1,
+    "inicio": "27/11 09:24",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": true,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 91
+   },
+   {
+    "card": 2100559,
+    "vendedor": "Fernando",
+    "cliente": "Elisandra",
+    "telefone": "5542998151001",
+    "categoria": "sem tag de tipo",
+    "valor": "4189.59",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 573.1,
+    "ciclo_dias": 23.9,
+    "inicio": "03/11 13:34",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": true,
+    "pedido_citado": true,
+    "pix_enviado": false,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 274
+   },
+   {
+    "card": 9925788,
+    "vendedor": "Douglas",
+    "cliente": "Luiz Henrique Lau",
+    "telefone": "5542999747372",
+    "categoria": "GRAMA",
+    "valor": "200.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "ciclo_horas": 66.5,
+    "ciclo_dias": 2.8,
+    "inicio": "24/11 15:22",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": false,
+    "pedido_citado": false,
+    "pix_enviado": false,
+    "comprovante_cliente": false,
+    "vai_pagar_na_loja": false,
+    "mensagens_lidas": 5
+   },
+   {
+    "card": 3481597,
+    "vendedor": "Jaqueline",
+    "cliente": "Vanessa",
+    "telefone": "5542999895317",
+    "categoria": "FORRAÇÃO",
+    "valor": "111.00",
+    "notas": [
+     {
+      "em": "28/09 15:01",
+      "autor": "Fernando",
+      "texto": "AGUARDANDO RESPOSTA DO CLIENTE"
+     },
+     {
+      "em": "29/09 10:06",
+      "autor": "Douglas",
+      "texto": "RETOMADO UMA ABORDAGEM DIFERENTE"
+     }
+    ],
+    "ligacao_anotada": false,
+    "ciclo_horas": 1.1,
+    "ciclo_dias": 0.0,
+    "inicio": "16/11 09:52",
+    "inicio_pela_conversa": true,
+    "card_reaproveitado": false,
+    "pdf_enviado": true,
+    "pedido_citado": true,
+    "pix_enviado": true,
+    "comprovante_cliente": true,
+    "vai_pagar_na_loja": true,
+    "mensagens_lidas": 259
+   }
+  ],
+  "ciclo_mediana_horas": 5.2,
+  "ciclo_por_categoria_horas": {
+   "BUQUES": {
+    "vendas": 12,
+    "mediana_horas": 4.8
+   },
+   "FLOR DE PRESENTE": {
+    "vendas": 1,
+    "mediana_horas": 24.1
+   },
+   "FORRAÇÃO": {
+    "vendas": 2,
+    "mediana_horas": 1.2
+   },
+   "GRAMA": {
+    "vendas": 2,
+    "mediana_horas": 58.8
+   },
+   "TERRA / SUBSTRATO": {
+    "vendas": 1,
+    "mediana_horas": 165.0
+   },
+   "sem tag de tipo": {
+    "vendas": 2,
+    "mediana_horas": 287.1
+   }
+  },
+  "processo": {
+   "vendas": 20,
+   "pdf_enviado": 3,
+   "pix_enviado": 11,
+   "comprovante_cliente": 13,
+   "vai_pagar_na_loja": 8
+  }
+ },
+ "ciclo_30_dias": {
+  "vendas": 183,
+  "mediana_horas": 62.8,
+  "faixas": {
+   "mesmo dia": 61,
+   "1 a 3 dias": 39,
+   "4 a 7 dias": 31,
+   "mais de 7 dias": 52
+  },
+  "definicao": "criação do card → venda ganha (aproximação: card reaproveitado conta desde a criação; acima de 60 dias fica de fora)"
+ },
+ "onde_travou": {
+  "itens": [
+   {
+    "card": 10066104,
+    "vendedor": "Carine",
+    "cliente": "1011828978642656",
+    "telefone": "1011828978642656",
+    "categoria": "sem tag de tipo",
+    "valor": null,
+    "notas": [],
+    "ligacao_anotada": false,
+    "coluna": "Incógnita",
+    "motivo": "",
+    "motivo_categoria": null,
+    "etapa": "sem interação do cliente depois do 1º contato",
+    "mensagens_lidas": 3,
+    "ultima_do_vendedor": "apenas 490,00",
+    "ultima_do_cliente": "Valor ?"
+   },
+   {
+    "card": 10059990,
+    "vendedor": "Carine",
+    "cliente": "Eliza",
+    "telefone": "5542999316274",
+    "categoria": "FLOR DE PRESENTE",
+    "valor": "30.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "coluna": "Venda Perdida",
+    "motivo": "dsisistio da compra",
+    "motivo_categoria": "outro",
+    "etapa": "outra (ler a conversa)",
+    "mensagens_lidas": 11,
+    "ultima_do_vendedor": "dissponha]",
+    "ultima_do_cliente": "Viu, acabei desistindo da ideia, mas obrigada por responder"
+   },
+   {
+    "card": 10065080,
+    "vendedor": "Carine",
+    "cliente": "Sabrina",
+    "telefone": "5542999099361",
+    "categoria": "BUQUES",
+    "valor": "0.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "coluna": "Incógnita",
+    "motivo": "",
+    "motivo_categoria": null,
+    "etapa": "cliente escreveu por último (ficou sem resposta)",
+    "mensagens_lidas": 11,
+    "ultima_do_vendedor": "ja vou deixar certinho aqui",
+    "ultima_do_cliente": "Oi"
+   },
+   {
+    "card": 9934147,
+    "vendedor": "Carine",
+    "cliente": "Douglas Lima",
+    "telefone": "5542991326851",
+    "categoria": "sem tag de tipo",
+    "valor": "0.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "coluna": "Incógnita",
+    "motivo": "",
+    "motivo_categoria": null,
+    "etapa": "depois de foto / opções",
+    "mensagens_lidas": 368,
+    "ultima_do_vendedor": "eita vida",
+    "ultima_do_cliente": "Tinha mandado no teu celular"
+   },
+   {
+    "card": 9815190,
+    "vendedor": "Douglas",
+    "cliente": "Andreia",
+    "telefone": "5542991532285",
+    "categoria": "sem tag de tipo",
+    "valor": null,
+    "notas": [
+     {
+      "em": "27/11 15:05",
+      "autor": "Douglas",
+      "texto": "cliente parou de responder"
+     }
+    ],
+    "ligacao_anotada": false,
+    "coluna": "Incógnita",
+    "motivo": "",
+    "motivo_categoria": null,
+    "etapa": "sem conversa no WhatsApp, só nota (ler a nota)",
+    "mensagens_lidas": 0,
+    "ultima_do_vendedor": null,
+    "ultima_do_cliente": null
+   },
+   {
+    "card": 9887132,
+    "vendedor": "Douglas",
+    "cliente": "554591050614",
+    "telefone": "5545991050614",
+    "categoria": "sem tag de tipo",
+    "valor": null,
+    "notas": [
+     {
+      "em": "27/11 15:03",
+      "autor": "Douglas",
+      "texto": "nao temos logistica pra foz do iguaçu"
+     }
+    ],
+    "ligacao_anotada": false,
+    "coluna": "Incógnita",
+    "motivo": "",
+    "motivo_categoria": null,
+    "etapa": "sem conversa no WhatsApp, só nota (ler a nota)",
+    "mensagens_lidas": 0,
+    "ultima_do_vendedor": null,
+    "ultima_do_cliente": null
+   },
+   {
+    "card": 10057350,
+    "vendedor": "Douglas",
+    "cliente": "Jö 😍",
+    "telefone": "5542999186412",
+    "categoria": "sem tag de tipo",
+    "valor": null,
+    "notas": [
+     {
+      "em": "27/11 15:02",
+      "autor": "Douglas",
+      "texto": "perguntou endereço da loja"
+     }
+    ],
+    "ligacao_anotada": false,
+    "coluna": "Incógnita",
+    "motivo": "",
+    "motivo_categoria": null,
+    "etapa": "cliente escreveu por último (ficou sem resposta)",
+    "mensagens_lidas": 10,
+    "ultima_do_vendedor": "prox ao panka",
+    "ultima_do_cliente": "Obrigada"
+   },
+   {
+    "card": 9205396,
+    "vendedor": "Douglas",
+    "cliente": "554298668696",
+    "telefone": "5542998668696",
+    "categoria": "sem tag de tipo",
+    "valor": null,
+    "notas": [
+     {
+      "em": "27/11 11:55",
+      "autor": "Douglas",
+      "texto": "produto que nao temos"
+     }
+    ],
+    "ligacao_anotada": false,
+    "coluna": "Incógnita",
+    "motivo": "",
+    "motivo_categoria": null,
+    "etapa": "sem conversa no WhatsApp, só nota (ler a nota)",
+    "mensagens_lidas": 0,
+    "ultima_do_vendedor": null,
+    "ultima_do_cliente": null
+   },
+   {
+    "card": 9276032,
+    "vendedor": "Douglas",
+    "cliente": "Célita",
+    "telefone": "5542998342110",
+    "categoria": "PLANTAS ORMAMENTAIS",
+    "valor": "88.00",
+    "notas": [
+     {
+      "em": "11/11 17:16",
+      "autor": "Douglas",
+      "texto": "nao temos a planta  que  ela  quer , fiquei de avisar se chegar , planta  bem especifica"
+     }
+    ],
+    "ligacao_anotada": false,
+    "coluna": "Venda Perdida",
+    "motivo": "parou de responder",
+    "motivo_categoria": "cliente sem retorno (não explica a perda)",
+    "etapa": "outra (ler a conversa)",
+    "mensagens_lidas": 33,
+    "ultima_do_vendedor": "que equivale a N4 mais ou menos",
+    "ultima_do_cliente": "Oi"
+   },
+   {
+    "card": 6601359,
+    "vendedor": "Douglas",
+    "cliente": "Jos",
+    "telefone": "5542988858400",
+    "categoria": "sem tag de tipo",
+    "valor": "237.86",
+    "notas": [
+     {
+      "em": "31/10 16:07",
+      "autor": "Edimar",
+      "texto": "agendei msg passando o valor do frete...aguardando a resposta"
+     },
+     {
+      "em": "04/11 15:35",
+      "autor": "Edimar",
+      "texto": "pedido feito, apenas tirando informações sobre a retirada"
+     }
+    ],
+    "ligacao_anotada": false,
+    "coluna": "Incógnita",
+    "motivo": "",
+    "motivo_categoria": null,
+    "etapa": "sem conversa no WhatsApp, só nota (ler a nota)",
+    "mensagens_lidas": 0,
+    "ultima_do_vendedor": null,
+    "ultima_do_cliente": null
+   },
+   {
+    "card": 6381007,
+    "vendedor": "Douglas",
+    "cliente": "Fernando Rosa",
+    "telefone": "5542999832993",
+    "categoria": "PLANTAS ORMAMENTAIS",
+    "valor": "200.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "coluna": "Venda Perdida",
+    "motivo": "parou de responder",
+    "motivo_categoria": "cliente sem retorno (não explica a perda)",
+    "etapa": "depois do preço",
+    "mensagens_lidas": 21,
+    "ultima_do_vendedor": "nessa quantidade",
+    "ultima_do_cliente": "Buchinho mais ou menos  9"
+   },
+   {
+    "card": 2680504,
+    "vendedor": "Fernando",
+    "cliente": "Elisandra",
+    "telefone": "5542998151001",
+    "categoria": "sem tag de tipo",
+    "valor": "849.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "coluna": "Venda Perdida",
+    "motivo": "primeira negociação cliente nao  quis na segunda sim e voltou a coluna",
+    "motivo_categoria": "outro",
+    "etapa": "cliente escreveu por último (ficou sem resposta)",
+    "mensagens_lidas": 274,
+    "ultima_do_vendedor": "abrindo ja vou resolvendo pra vc",
+    "ultima_do_cliente": "Entendi, consigo sim"
+   },
+   {
+    "card": 10041237,
+    "vendedor": "Carine",
+    "cliente": "Joaninha Flores",
+    "telefone": "5542984237427",
+    "categoria": "FLOR DE CORTE",
+    "valor": "120.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "coluna": "Venda Perdida",
+    "motivo": "nao quis maiis",
+    "motivo_categoria": "outro",
+    "etapa": "outra (ler a conversa)",
+    "mensagens_lidas": 20,
+    "ultima_do_vendedor": "disponha",
+    "ultima_do_cliente": "Oi, desculpa, não vou ficar, muito obrigada pela disposição e pelo atendimento"
+   },
+   {
+    "card": 10027927,
+    "vendedor": "Carine",
+    "cliente": "Michele",
+    "telefone": "5542999919100",
+    "categoria": "BUQUES",
+    "valor": "30.00",
+    "notas": [],
+    "ligacao_anotada": false,
+    "coluna": "Venda Perdida",
+    "motivo": "comprou em outro lugar",
+    "motivo_categoria": "comprou em outro lugar",
+    "etapa": "depois do preço",
+    "mensagens_lidas": 15,
+    "ultima_do_vendedor": "ah mais  que bom que deu certoo",
+    "ultima_do_cliente": "Obrigada. Meu marido acabou pegando em outra floricultura pq ficamos com.medo de ficar sem rsrs"
+   },
+   {
+    "card": 9832435,
+    "vendedor": "Jaqueline",
+    "cliente": "Isabeli",
+    "telefone": "5542998730487",
+    "categoria": "CEDROS",
+    "valor": "19.99",
+    "notas": [
+     {
+      "em": "23/11 18:05",
+      "autor": "Jaqueline",
+      "texto": "reativação  de mensagem !"
+     },
+     {
+      "em": "26/11 10:45",
+      "autor": "Jaqueline",
+      "texto": "mensagem agendada 27/11"
+     },
+     {
+      "em": "27/11 09:16",
+      "autor": "Jaqueline",
+      "texto": "clt nao retorna"
+     }
+    ],
+    "ligacao_anotada": false,
+    "coluna": "Venda Perdida",
+    "motivo": "clt nao retorna",
+    "motivo_categoria": "outro",
+    "etapa": "outra (ler a conversa)",
+    "mensagens_lidas": 26,
+    "ultima_do_vendedor": "vamos dar continuidade em seu atendimento?",
+    "ultima_do_cliente": "Qual o tamanho do que 19,99?"
+   },
+   {
+    "card": 9840641,
+    "vendedor": "Jaqueline",
+    "cliente": "Vanessa",
+    "telefone": "5542999895317",
+    "categoria": "FORRAÇÃO",
+    "valor": "19.99",
+    "notas": [
+     {
+      "em": "27/11 09:00",
+      "autor": "Jaqueline",
+      "texto": "clt nao retorna"
+     }
+    ],
+    "ligacao_anotada": false,
+    "coluna": "Venda Perdida",
+    "motivo": "clt nao retorna",
+    "motivo_categoria": "outro",
+    "etapa": "depois de quantidade / medida",
+    "mensagens_lidas": 259,
+    "ultima_do_vendedor": "boom diaa Vanessa tudo bem ? vamos aproveitar a black e finalizar seu pedido ?",
+    "ultima_do_cliente": "São 15 mudas?"
+   },
+   {
+    "card": 9468601,
+    "vendedor": "Edimar",
+    "cliente": "Jair Koefender",
+    "telefone": "5542999910004",
+    "categoria": "GRAMA",
+    "valor": "1800.00",
+    "notas": [
+     {
+      "em": "11/11 16:47",
+      "autor": "Edimar",
+      "texto": "não quer para esses dias, não  responde mais então agendei uma mensagem para daqui 20 dias"
+     }
+    ],
+    "ligacao_anotada": false,
+    "coluna": "Venda Perdida",
+    "motivo": "cliente curioso...fiz abordagem agendei msg e não quer nada... disse que quando precisar manda msg",
+    "motivo_categoria": "desistiu, adiou ou prazo",
+    "etapa": "depois do preço",
+    "mensagens_lidas": 17,
+    "ultima_do_vendedor": "seu planejamento seria para qual data aproximadamente?",
+    "ultima_do_cliente": "Eu te aviso se for fazer..agendei teu celular aqui"
+   },
+   {
+    "card": 9839605,
+    "vendedor": "Jaqueline",
+    "cliente": "Isabelly Lopes",
+    "telefone": "5542984147192",
+    "categoria": "CEDROS",
+    "valor": "19.99",
+    "notas": [
+     {
+      "em": "25/11 09:01",
+      "autor": "Jaqueline",
+      "texto": "reativação  de mensagem !"
+     }
+    ],
+    "ligacao_anotada": false,
+    "coluna": "Venda Perdida",
+    "motivo": "clt nao responde",
+    "motivo_categoria": "cliente sem retorno (não explica a perda)",
+    "etapa": "outra (ler a conversa)",
+    "mensagens_lidas": 20,
+    "ultima_do_vendedor": "vamos finalizar seu pedido?",
+    "ultima_do_cliente": "tem? *"
+   }
+  ],
+  "por_etapa": [
+   [
+    "outra (ler a conversa)",
+    5
+   ],
+   [
+    "sem conversa no WhatsApp, só nota (ler a nota)",
+    4
+   ],
+   [
+    "cliente escreveu por último (ficou sem resposta)",
+    3
+   ],
+   [
+    "depois do preço",
+    3
+   ],
+   [
+    "sem interação do cliente depois do 1º contato",
+    1
+   ],
+   [
+    "depois de foto / opções",
+    1
+   ],
+   [
+    "depois de quantidade / medida",
+    1
+   ]
+  ],
+  "por_vendedor": {
+   "Carine": [
+    [
+     "outra (ler a conversa)",
+     2
+    ],
+    [
+     "sem interação do cliente depois do 1º contato",
+     1
+    ],
+    [
+     "cliente escreveu por último (ficou sem resposta)",
+     1
+    ],
+    [
+     "depois de foto / opções",
+     1
+    ],
+    [
+     "depois do preço",
+     1
+    ]
+   ],
+   "Douglas": [
+    [
+     "sem conversa no WhatsApp, só nota (ler a nota)",
+     4
+    ],
+    [
+     "cliente escreveu por último (ficou sem resposta)",
+     1
+    ],
+    [
+     "outra (ler a conversa)",
+     1
+    ],
+    [
+     "depois do preço",
+     1
+    ]
+   ],
+   "Edimar": [
+    [
+     "depois do preço",
+     1
+    ]
+   ],
+   "Fernando": [
+    [
+     "cliente escreveu por último (ficou sem resposta)",
+     1
+    ]
+   ],
+   "Jaqueline": [
+    [
+     "outra (ler a conversa)",
+     2
+    ],
+    [
+     "depois de quantidade / medida",
+     1
+    ]
+   ]
+  }
+ },
+ "rotina_followup": {
+  "itens": [
+   {
+    "card": 9908295,
+    "vendedor": "Fernando",
+    "cliente": "Welinton Luiz 🇮🇹",
+    "telefone": "5542998043793",
+    "categoria": "GRAMA",
+    "valor": null,
+    "notas": [],
+    "ligacao_anotada": false,
+    "coluna": "Follow-up 1",
+    "tem_tag": true,
+    "tem_valor": false,
+    "tem_agenda": false,
+    "tem_nota_hoje": false,
+    "completo": false
+   },
+   {
+    "card": 9884812,
+    "vendedor": "Fernando",
+    "cliente": "VÂNIA MELO",
+    "telefone": "5542999089861",
+    "categoria": "PEDRA",
+    "valor": null,
+    "notas": [],
+    "ligacao_anotada": false,
+    "coluna": "Follow-up 2",
+    "tem_tag": true,
+    "tem_valor": false,
+    "tem_agenda": false,
+    "tem_nota_hoje": false,
+    "completo": false
+   },
+   {
+    "card": 4492083,
+    "vendedor": "Jaqueline",
+    "cliente": "simonidiedio",
+    "telefone": "5542984081242",
+    "categoria": "FOLHAGENS",
+    "valor": null,
+    "notas": [],
+    "ligacao_anotada": false,
+    "coluna": "Follow-up 1",
+    "tem_tag": true,
+    "tem_valor": false,
+    "tem_agenda": false,
+    "tem_nota_hoje": false,
+    "completo": false
+   }
+  ],
+  "por_vendedor": {
+   "Fernando": {
+    "cards": 2,
+    "tem_tag": 2,
+    "tem_valor": 0,
+    "tem_agenda": 0,
+    "tem_nota_hoje": 0,
+    "completo": 0
+   },
+   "Jaqueline": {
+    "cards": 1,
+    "tem_tag": 1,
+    "tem_valor": 0,
+    "tem_agenda": 0,
+    "tem_nota_hoje": 0,
+    "completo": 0
+   }
+  },
+  "total": {
+   "cards": 3,
+   "tem_tag": 3
+  }
+ },
+ "conversao_por_categoria": {
+  "BUQUES": {
+   "encerrados": 14,
+   "vendas": 12,
+   "valor": 1422.94,
+   "conversao": 0.86
+  },
+  "sem tag de tipo": {
+   "encerrados": 10,
+   "vendas": 2,
+   "valor": 4658.59,
+   "conversao": 0.2
+  },
+  "FORRAÇÃO": {
+   "encerrados": 3,
+   "vendas": 2,
+   "valor": 311.0,
+   "conversao": 0.67
+  },
+  "GRAMA": {
+   "encerrados": 3,
+   "vendas": 2,
+   "valor": 700.0,
+   "conversao": 0.67
+  },
+  "FLOR DE PRESENTE": {
+   "encerrados": 2,
+   "vendas": 1,
+   "valor": 45.0,
+   "conversao": 0.5
+  },
+  "PLANTAS ORMAMENTAIS": {
+   "encerrados": 2,
+   "vendas": 0,
+   "valor": 0,
+   "conversao": 0.0
+  },
+  "CEDROS": {
+   "encerrados": 2,
+   "vendas": 0,
+   "valor": 0,
+   "conversao": 0.0
+  },
+  "TERRA / SUBSTRATO": {
+   "encerrados": 1,
+   "vendas": 1,
+   "valor": 0,
+   "conversao": 1.0
+  },
+  "FLOR DE CORTE": {
+   "encerrados": 1,
+   "vendas": 0,
+   "valor": 0,
+   "conversao": 0.0
+  }
+ }
+}
