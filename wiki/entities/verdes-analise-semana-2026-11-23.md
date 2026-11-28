@@ -97,3 +97,36 @@ A regra do rodízio é Jaqueline 40 · Carine 40 · Edimar 20.
 - Para **refazer** um relatório desta semana: os arquivos de `relatorios/dados/semana_2026-11-23/` e esta página bastam. Não precisa coletar de novo.
 - Para a **próxima** semana: ler esta página primeiro (o que já se sabe e o que testar) e comparar com a seção 1.
 - As mensagens brutas (cerca de 5 MB por semana) **não** ficam guardadas: são pesadas e têm conteúdo de clientes. Os derivados bastam para qualquer número desta semana.
+
+
+## 6. Refeito no calendário novo: sábado a sexta (21–27/11) — gerência nº 1 reenviada em 28/11, 15h09
+
+A gerência das 12h40 (23–28/11) foi **apagada** do WhatsApp do Fernando. O e-mail dela não tem como ser desfeito. No lugar foi a versão de 21 a 27/11 (`relatorios/gerencia/Gerencia_VP_n01_2026-11-21_a_27.md`), com o **ciclo da venda**. Dados derivados: `relatorios/dados/semana_2026-11-21/` (`semana.json`, `gerencia.json`, `ciclo.json`).
+
+**Números de fechamento (21–27/11):**
+- 269 clientes novos · 308 encerramentos (306 pelo Ações).
+- 80 vendas, R$ 39.740,69, sendo R$ 22.187,53 em 6 vendas do Fernando; a equipe vendeu R$ 17.553,16.
+- 114 perdas · conversão de 41%.
+- 1ª resposta 28 min (soma dos dias úteis) · 64 clientes novos sem resposta.
+- Exceções: 90% do coordenador · resposta ao follow-up em 7 dias: 55% (12 de 22).
+- Atendimento Inicial com 85 cards.
+
+**Ciclo da venda (`ciclo.py`):**
+- 79 vendas, mediana de 1,9 dia: 35% no mesmo dia · 28% em 1 a 3 dias · 25% em 4 a 7 dias · 11% em mais de 7.
+- **Fecharam depois de um follow-up: 21 vendas (27%), R$ 7.554,99, mediana de 4,9 dias** — 17 das 21 depois do 4º dia. Sem follow-up: 58 vendas, 1,0 dia.
+- **Origem (coorte de clientes novos → venda):**
+  - anúncio: 46 → 6 (13%), fecha em 1,1 dia;
+  - WhatsApp direto: 128 → 26 (20%), 0,7 dia;
+  - Instagram/Facebook: 26 → 1 (4%);
+  - quem já conversava antes da semana: 42 vendas, R$ 29.606,42, 3,2 dias — é o dinheiro grande.
+- As vendas grandes estão quase todas **sem tag de tipo** (11 vendas, R$ 29.987,58).
+
+**Conclusões novas:**
+- (a) O follow-up responde por 1 em cada 4 vendas e leva cerca de 5 dias. A cobrança de mensagem agendada no follow-up tem retorno comprovado.
+- (b) O lead de anúncio converte menos que o WhatsApp direto. Insumo para o marketing: comparar custo por venda, não por lead (Tintim).
+- (c) O Instagram quase não converte pelo WhatsApp.
+- (d) Sem tag de tipo nas vendas grandes, o ciclo por categoria não enxerga o ticket alto.
+
+**Falhas do instrumento achadas:**
+- `semana.py`: com início no sábado, o agregado semanal de tempo de resposta saiu inconsistente (149 respondidos, contra 227 na soma dos dias). O relatório usou a soma dos dias. **Corrigir antes de 04/12.**
+- A origem não é lida quando a conversa começou antes do período; a coleta não traz a prévia do anúncio. Ajuste pendente no coletor.

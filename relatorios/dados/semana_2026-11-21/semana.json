@@ -1,0 +1,1577 @@
+{
+ "ini": "2026-11-21",
+ "fim": "2026-11-27",
+ "coleta": "28/11/2026 15:07",
+ "volume": {
+  "negocios": 7705,
+  "agendamentos": 287,
+  "notas": 225,
+  "cards_com_mensagem": 693,
+  "mensagens": 26841
+ },
+ "entrada": {
+  "total": 269,
+  "por_dia": {
+   "2026-11-21": 29,
+   "2026-11-22": 7,
+   "2026-11-23": 46,
+   "2026-11-24": 42,
+   "2026-11-25": 51,
+   "2026-11-26": 42,
+   "2026-11-27": 52
+  },
+  "por_vendedor": [
+   [
+    "Carine",
+    100
+   ],
+   [
+    "Edimar",
+    73
+   ],
+   [
+    "Jaqueline",
+    46
+   ],
+   [
+    "Fernando",
+    27
+   ],
+   [
+    "Douglas",
+    21
+   ],
+   [
+    "Luana",
+    2
+   ]
+  ]
+ },
+ "coorte": {
+  "destino": [
+   [
+    "em aberto · Atendimento Inicial",
+    65
+   ],
+   [
+    "em aberto · Atendimento de Vendedores",
+    60
+   ],
+   [
+    "venda",
+    44
+   ],
+   [
+    "incógnita",
+    38
+   ],
+   [
+    "perdida",
+    25
+   ],
+   [
+    "não comercial",
+    19
+   ],
+   [
+    "em aberto · Follow-up 1",
+    11
+   ],
+   [
+    "em aberto · Follow-up 2",
+    4
+   ],
+   [
+    "em aberto · Atendimento Inicial (Meta)",
+    2
+   ],
+   [
+    "venda (fora da coluna)",
+    1
+   ]
+  ],
+  "dias_ate_encerrar_mediana": 1.1,
+  "por_vendedor": {
+   "Carine": {
+    "incógnita": 16,
+    "venda": 31,
+    "em aberto": 37,
+    "perdida": 14,
+    "não comercial": 1,
+    "venda (fora da coluna)": 1
+   },
+   "Jaqueline": {
+    "venda": 8,
+    "em aberto": 21,
+    "perdida": 8,
+    "incógnita": 5,
+    "não comercial": 4
+   },
+   "Edimar": {
+    "em aberto": 62,
+    "venda": 3,
+    "incógnita": 6,
+    "perdida": 1,
+    "não comercial": 1
+   },
+   "Douglas": {
+    "incógnita": 11,
+    "não comercial": 2,
+    "venda": 1,
+    "em aberto": 5,
+    "perdida": 2
+   },
+   "Fernando": {
+    "não comercial": 10,
+    "venda": 1,
+    "em aberto": 16
+   },
+   "Luana": {
+    "não comercial": 1,
+    "em aberto": 1
+   }
+  },
+  "valor_vendido": 12183.7
+ },
+ "encerramentos": {
+  "total": 308,
+  "por_acoes": 306,
+  "por_dia": {
+   "2026-11-21": [
+    50,
+    50
+   ],
+   "2026-11-22": [
+    0,
+    0
+   ],
+   "2026-11-23": [
+    77,
+    77
+   ],
+   "2026-11-24": [
+    49,
+    49
+   ],
+   "2026-11-25": [
+    43,
+    43
+   ],
+   "2026-11-26": [
+    44,
+    43
+   ],
+   "2026-11-27": [
+    45,
+    44
+   ]
+  },
+  "por_vendedor": {
+   "Carine": [
+    106,
+    106
+   ],
+   "Douglas": [
+    45,
+    45
+   ],
+   "Edimar": [
+    69,
+    68
+   ],
+   "Fernando": [
+    23,
+    23
+   ],
+   "Jaqueline": [
+    63,
+    62
+   ],
+   "Luana": [
+    2,
+    2
+   ]
+  },
+  "por_coluna": [
+   [
+    "Venda Perdida",
+    114
+   ],
+   [
+    "Incógnita",
+    84
+   ],
+   [
+    "Venda Efetivada",
+    80
+   ],
+   [
+    "Não Comercial",
+    30
+   ]
+  ],
+  "vendas": 80,
+  "vendas_ok": 76,
+  "valor_vendas_ok": 39740.69,
+  "vendas_por_vendedor": [
+   [
+    "Carine",
+    49
+   ],
+   [
+    "Jaqueline",
+    11
+   ],
+   [
+    "Edimar",
+    7
+   ],
+   [
+    "Fernando",
+    6
+   ],
+   [
+    "Douglas",
+    6
+   ]
+  ],
+  "perdas": 114,
+  "perdas_com_motivo": 113,
+  "motivos_perda": [
+   [
+    "parou de responder",
+    10
+   ],
+   [
+    "clt nao mostra interesse",
+    7
+   ],
+   [
+    "nao tive retorno",
+    6
+   ],
+   [
+    "clt nao retorna",
+    4
+   ],
+   [
+    "clt nao responde",
+    2
+   ],
+   [
+    "clt nao tem interesse",
+    2
+   ],
+   [
+    "não responde mais",
+    2
+   ],
+   [
+    "dsisistio da compra",
+    1
+   ],
+   [
+    "primeira negociação cliente nao  quis na segunda sim e volto",
+    1
+   ],
+   [
+    "nao quis maiis",
+    1
+   ],
+   [
+    "comprou em outro lugar",
+    1
+   ],
+   [
+    "cliente curioso...fiz abordagem agendei msg e não quer nada.",
+    1
+   ],
+   [
+    "nao temos o produto",
+    1
+   ],
+   [
+    "mto mora no  paraguai, nao conseguimos   enviar",
+    1
+   ],
+   [
+    "parou de responder\ncuriosos da jaboticaba",
+    1
+   ]
+  ],
+  "incognita": 84,
+  "incognita_ganho": 1
+ },
+ "agendamentos": {
+  "criados": 37,
+  "por_dia": {
+   "2026-11-21": 8,
+   "2026-11-22": 0,
+   "2026-11-23": 7,
+   "2026-11-24": 2,
+   "2026-11-25": 6,
+   "2026-11-26": 11,
+   "2026-11-27": 3
+  },
+  "por_vendedor": [
+   [
+    "Edimar",
+    12
+   ],
+   [
+    "Carine",
+    10
+   ],
+   [
+    "Jaqueline",
+    9
+   ],
+   [
+    "Fernando",
+    6
+   ]
+  ],
+  "enviados_na_semana": 31
+ },
+ "notas": {
+  "total": 138,
+  "com_data": 9,
+  "por_autor": {
+   "Jaqueline": [
+    62,
+    8
+   ],
+   "Edimar": [
+    41,
+    1
+   ],
+   "Douglas": [
+    22,
+    0
+   ],
+   "Carine": [
+    13,
+    0
+   ]
+  },
+  "por_dia": {
+   "2026-11-21": 35,
+   "2026-11-22": 0,
+   "2026-11-23": 39,
+   "2026-11-24": 19,
+   "2026-11-25": 14,
+   "2026-11-26": 21,
+   "2026-11-27": 10
+  }
+ },
+ "tempo_resposta": {
+  "por_dia": {
+   "2026-11-23": {
+    "TPR": {
+     "Carine": {
+      "respondidos": 12,
+      "mediana_min": 25.227408333333333,
+      "p90_min": 78.62521166666666,
+      "sem_resposta": 1,
+      "sem_resposta_mediana_aberto_min": 2400.0,
+      "aguardando_abertura": 0
+     },
+     "Douglas": {
+      "respondidos": 3,
+      "mediana_min": 4.911616666666666,
+      "p90_min": 6.873576666666667,
+      "sem_resposta": 4,
+      "sem_resposta_mediana_aberto_min": 2541.8389666666662,
+      "aguardando_abertura": 0
+     },
+     "Edimar": {
+      "respondidos": 17,
+      "mediana_min": 58.6377,
+      "p90_min": 112.57929666666666,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Fernando": {
+      "respondidos": 6,
+      "mediana_min": 112.31465833333334,
+      "p90_min": 304.6187083333333,
+      "sem_resposta": 4,
+      "sem_resposta_mediana_aberto_min": 2491.3616583333333,
+      "aguardando_abertura": 0
+     },
+     "Jaqueline": {
+      "respondidos": 15,
+      "mediana_min": 76.06826666666666,
+      "p90_min": 237.82750666666666,
+      "sem_resposta": 1,
+      "sem_resposta_mediana_aberto_min": 2746.3715500000003,
+      "aguardando_abertura": 0
+     },
+     "Luana": {
+      "respondidos": 1,
+      "mediana_min": 347.42735,
+      "p90_min": 347.42735,
+      "sem_resposta": 1,
+      "sem_resposta_mediana_aberto_min": 831.82675,
+      "aguardando_abertura": 0
+     },
+     "Equipe": {
+      "respondidos": 54,
+      "mediana_min": 59.47796666666667,
+      "p90_min": 231.90209666666667,
+      "sem_resposta": 11,
+      "sem_resposta_mediana_aberto_min": 2495.30445,
+      "aguardando_abertura": 0
+     }
+    },
+    "TR": {
+     "Carine": {
+      "respondidos": 86,
+      "mediana_min": 4.627966666666667,
+      "p90_min": 31.976108333333336,
+      "sem_resposta": 2,
+      "sem_resposta_mediana_aberto_min": 1720.425575,
+      "aguardando_abertura": 0
+     },
+     "Douglas": {
+      "respondidos": 7,
+      "mediana_min": 8.847666666666667,
+      "p90_min": 148.6450066666667,
+      "sem_resposta": 3,
+      "sem_resposta_mediana_aberto_min": 2534.4591166666664,
+      "aguardando_abertura": 0
+     },
+     "Edimar": {
+      "respondidos": 51,
+      "mediana_min": 8.2841,
+      "p90_min": 63.0275,
+      "sem_resposta": 2,
+      "sem_resposta_mediana_aberto_min": 2586.2418666666667,
+      "aguardando_abertura": 0
+     },
+     "Fernando": {
+      "respondidos": 5,
+      "mediana_min": 121.81054999999999,
+      "p90_min": 607.4913033333335,
+      "sem_resposta": 2,
+      "sem_resposta_mediana_aberto_min": 2481.3639166666667,
+      "aguardando_abertura": 0
+     },
+     "Jaqueline": {
+      "respondidos": 93,
+      "mediana_min": 5.2579166666666675,
+      "p90_min": 175.49066999999994,
+      "sem_resposta": 2,
+      "sem_resposta_mediana_aberto_min": 2401.321825,
+      "aguardando_abertura": 0
+     },
+     "Luana": {
+      "respondidos": 1,
+      "mediana_min": 51.97293333333334,
+      "p90_min": 51.97293333333334,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Equipe": {
+      "respondidos": 243,
+      "mediana_min": 6.1560999999999995,
+      "p90_min": 88.15855000000002,
+      "sem_resposta": 11,
+      "sem_resposta_mediana_aberto_min": 2479.5475,
+      "aguardando_abertura": 0
+     }
+    }
+   },
+   "2026-11-24": {
+    "TPR": {
+     "Carine": {
+      "respondidos": 12,
+      "mediana_min": 29.162258333333334,
+      "p90_min": 118.06215666666668,
+      "sem_resposta": 3,
+      "sem_resposta_mediana_aberto_min": 2125.038183333333,
+      "aguardando_abertura": 0
+     },
+     "Douglas": {
+      "respondidos": 1,
+      "mediana_min": 37.70248333333333,
+      "p90_min": 37.70248333333333,
+      "sem_resposta": 1,
+      "sem_resposta_mediana_aberto_min": 2103.9860833333337,
+      "aguardando_abertura": 0
+     },
+     "Edimar": {
+      "respondidos": 20,
+      "mediana_min": 54.33099166666666,
+      "p90_min": 211.17765666666668,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Fernando": {
+      "respondidos": 0,
+      "mediana_min": null,
+      "p90_min": null,
+      "sem_resposta": 2,
+      "sem_resposta_mediana_aberto_min": 2267.725225,
+      "aguardando_abertura": 0
+     },
+     "Jaqueline": {
+      "respondidos": 4,
+      "mediana_min": 45.25839166666667,
+      "p90_min": 542.7022866666669,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Equipe": {
+      "respondidos": 37,
+      "mediana_min": 35.21716666666667,
+      "p90_min": 207.90957666666668,
+      "sem_resposta": 6,
+      "sem_resposta_mediana_aberto_min": 2139.8378833333336,
+      "aguardando_abertura": 0
+     }
+    },
+    "TR": {
+     "Carine": {
+      "respondidos": 93,
+      "mediana_min": 10.9483,
+      "p90_min": 177.84383333333324,
+      "sem_resposta": 2,
+      "sem_resposta_mediana_aberto_min": 1991.2845500000003,
+      "aguardando_abertura": 0
+     },
+     "Douglas": {
+      "respondidos": 14,
+      "mediana_min": 34.215266666666665,
+      "p90_min": 212.10830666666666,
+      "sem_resposta": 2,
+      "sem_resposta_mediana_aberto_min": 1846.911725,
+      "aguardando_abertura": 0
+     },
+     "Edimar": {
+      "respondidos": 66,
+      "mediana_min": 11.402491666666666,
+      "p90_min": 194.692225,
+      "sem_resposta": 3,
+      "sem_resposta_mediana_aberto_min": 1800.0,
+      "aguardando_abertura": 0
+     },
+     "Fernando": {
+      "respondidos": 24,
+      "mediana_min": 1.5939083333333333,
+      "p90_min": 197.9780066666666,
+      "sem_resposta": 3,
+      "sem_resposta_mediana_aberto_min": 2267.758316666667,
+      "aguardando_abertura": 0
+     },
+     "Jaqueline": {
+      "respondidos": 74,
+      "mediana_min": 3.800575,
+      "p90_min": 25.115036666666672,
+      "sem_resposta": 2,
+      "sem_resposta_mediana_aberto_min": 2218.4069083333334,
+      "aguardando_abertura": 0
+     },
+     "Luana": {
+      "respondidos": 4,
+      "mediana_min": 441.94435,
+      "p90_min": 886.1895516666667,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Equipe": {
+      "respondidos": 275,
+      "mediana_min": 7.2664333333333335,
+      "p90_min": 192.78306666666666,
+      "sem_resposta": 12,
+      "sem_resposta_mediana_aberto_min": 2117.2642833333334,
+      "aguardando_abertura": 0
+     }
+    }
+   },
+   "2026-11-25": {
+    "TPR": {
+     "Carine": {
+      "respondidos": 14,
+      "mediana_min": 9.508175000000001,
+      "p90_min": 78.50453000000003,
+      "sem_resposta": 5,
+      "sem_resposta_mediana_aberto_min": 1223.5995833333334,
+      "aguardando_abertura": 0
+     },
+     "Douglas": {
+      "respondidos": 1,
+      "mediana_min": 116.83188333333332,
+      "p90_min": 116.83188333333332,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Edimar": {
+      "respondidos": 20,
+      "mediana_min": 10.133625,
+      "p90_min": 38.788843333333354,
+      "sem_resposta": 3,
+      "sem_resposta_mediana_aberto_min": 1791.2020833333333,
+      "aguardando_abertura": 0
+     },
+     "Fernando": {
+      "respondidos": 2,
+      "mediana_min": 428.7614916666667,
+      "p90_min": 522.188925,
+      "sem_resposta": 6,
+      "sem_resposta_mediana_aberto_min": 1418.5522999999998,
+      "aguardando_abertura": 0
+     },
+     "Jaqueline": {
+      "respondidos": 3,
+      "mediana_min": 100.13145,
+      "p90_min": 116.87858333333332,
+      "sem_resposta": 1,
+      "sem_resposta_mediana_aberto_min": 1676.8986333333335,
+      "aguardando_abertura": 0
+     },
+     "Luana": {
+      "respondidos": 1,
+      "mediana_min": 164.33151666666666,
+      "p90_min": 164.33151666666666,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Equipe": {
+      "respondidos": 41,
+      "mediana_min": 11.95895,
+      "p90_min": 121.06536666666666,
+      "sem_resposta": 15,
+      "sem_resposta_mediana_aberto_min": 1620.0094333333332,
+      "aguardando_abertura": 0
+     }
+    },
+    "TR": {
+     "Carine": {
+      "respondidos": 84,
+      "mediana_min": 3.880608333333333,
+      "p90_min": 25.18148833333335,
+      "sem_resposta": 3,
+      "sem_resposta_mediana_aberto_min": 1382.2828333333334,
+      "aguardando_abertura": 0
+     },
+     "Douglas": {
+      "respondidos": 3,
+      "mediana_min": 235.93069999999997,
+      "p90_min": 398.80322,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Edimar": {
+      "respondidos": 63,
+      "mediana_min": 2.340033333333333,
+      "p90_min": 67.50724333333342,
+      "sem_resposta": 6,
+      "sem_resposta_mediana_aberto_min": 1351.3964166666665,
+      "aguardando_abertura": 0
+     },
+     "Fernando": {
+      "respondidos": 23,
+      "mediana_min": 3.3466,
+      "p90_min": 117.44771000000001,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Jaqueline": {
+      "respondidos": 22,
+      "mediana_min": 26.727216666666664,
+      "p90_min": 1017.2074400000002,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Luana": {
+      "respondidos": 12,
+      "mediana_min": 30.592858333333332,
+      "p90_min": 361.7513883333334,
+      "sem_resposta": 1,
+      "sem_resposta_mediana_aberto_min": 635.1106833333332,
+      "aguardando_abertura": 0
+     },
+     "Equipe": {
+      "respondidos": 207,
+      "mediana_min": 3.94875,
+      "p90_min": 237.92643333333336,
+      "sem_resposta": 10,
+      "sem_resposta_mediana_aberto_min": 1351.3964166666665,
+      "aguardando_abertura": 0
+     }
+    }
+   },
+   "2026-11-26": {
+    "TPR": {
+     "Carine": {
+      "respondidos": 18,
+      "mediana_min": 26.573841666666667,
+      "p90_min": 78.20313333333335,
+      "sem_resposta": 5,
+      "sem_resposta_mediana_aberto_min": 953.9166833333334,
+      "aguardando_abertura": 0
+     },
+     "Douglas": {
+      "respondidos": 1,
+      "mediana_min": 192.81346666666667,
+      "p90_min": 192.81346666666667,
+      "sem_resposta": 4,
+      "sem_resposta_mediana_aberto_min": 979.1751666666667,
+      "aguardando_abertura": 0
+     },
+     "Edimar": {
+      "respondidos": 10,
+      "mediana_min": 40.903375,
+      "p90_min": 138.38392666666664,
+      "sem_resposta": 3,
+      "sem_resposta_mediana_aberto_min": 649.5459333333333,
+      "aguardando_abertura": 0
+     },
+     "Fernando": {
+      "respondidos": 0,
+      "mediana_min": null,
+      "p90_min": null,
+      "sem_resposta": 4,
+      "sem_resposta_mediana_aberto_min": 846.5210666666667,
+      "aguardando_abertura": 0
+     },
+     "Jaqueline": {
+      "respondidos": 7,
+      "mediana_min": 23.083266666666667,
+      "p90_min": 138.55816333333334,
+      "sem_resposta": 1,
+      "sem_resposta_mediana_aberto_min": 600.0,
+      "aguardando_abertura": 0
+     },
+     "Luana": {
+      "respondidos": 1,
+      "mediana_min": 288.59288333333336,
+      "p90_min": 288.59288333333336,
+      "sem_resposta": 1,
+      "sem_resposta_mediana_aberto_min": 688.1787166666667,
+      "aguardando_abertura": 0
+     },
+     "Equipe": {
+      "respondidos": 37,
+      "mediana_min": 33.30941666666667,
+      "p90_min": 150.23828333333327,
+      "sem_resposta": 18,
+      "sem_resposta_mediana_aberto_min": 943.9928833333333,
+      "aguardando_abertura": 0
+     }
+    },
+    "TR": {
+     "Carine": {
+      "respondidos": 96,
+      "mediana_min": 4.876658333333333,
+      "p90_min": 77.49843333333334,
+      "sem_resposta": 8,
+      "sem_resposta_mediana_aberto_min": 725.6179916666667,
+      "aguardando_abertura": 0
+     },
+     "Douglas": {
+      "respondidos": 3,
+      "mediana_min": 41.93228333333333,
+      "p90_min": 235.52053666666666,
+      "sem_resposta": 2,
+      "sem_resposta_mediana_aberto_min": 895.381825,
+      "aguardando_abertura": 0
+     },
+     "Edimar": {
+      "respondidos": 42,
+      "mediana_min": 2.658175,
+      "p90_min": 53.66955,
+      "sem_resposta": 6,
+      "sem_resposta_mediana_aberto_min": 838.115825,
+      "aguardando_abertura": 0
+     },
+     "Fernando": {
+      "respondidos": 3,
+      "mediana_min": 184.84568333333334,
+      "p90_min": 195.58056333333334,
+      "sem_resposta": 1,
+      "sem_resposta_mediana_aberto_min": 988.4252333333333,
+      "aguardando_abertura": 0
+     },
+     "Jaqueline": {
+      "respondidos": 59,
+      "mediana_min": 1.9283499999999998,
+      "p90_min": 87.02248333333345,
+      "sem_resposta": 5,
+      "sem_resposta_mediana_aberto_min": 1126.7467,
+      "aguardando_abertura": 0
+     },
+     "Luana": {
+      "respondidos": 6,
+      "mediana_min": 25.754475000000003,
+      "p90_min": 241.95661666666666,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Equipe": {
+      "respondidos": 209,
+      "mediana_min": 3.9822333333333333,
+      "p90_min": 120.09029666666667,
+      "sem_resposta": 22,
+      "sem_resposta_mediana_aberto_min": 878.7446583333334,
+      "aguardando_abertura": 0
+     }
+    }
+   },
+   "2026-11-27": {
+    "TPR": {
+     "Carine": {
+      "respondidos": 27,
+      "mediana_min": 11.707916666666668,
+      "p90_min": 71.3998033333335,
+      "sem_resposta": 4,
+      "sem_resposta_mediana_aberto_min": 222.47606666666667,
+      "aguardando_abertura": 2
+     },
+     "Douglas": {
+      "respondidos": 2,
+      "mediana_min": 7.606199999999999,
+      "p90_min": 11.932973333333333,
+      "sem_resposta": 4,
+      "sem_resposta_mediana_aberto_min": 171.97785833333333,
+      "aguardando_abertura": 0
+     },
+     "Edimar": {
+      "respondidos": 17,
+      "mediana_min": 14.279116666666665,
+      "p90_min": 142.9233,
+      "sem_resposta": 3,
+      "sem_resposta_mediana_aberto_min": 531.9741833333334,
+      "aguardando_abertura": 0
+     },
+     "Fernando": {
+      "respondidos": 1,
+      "mediana_min": 4.172466666666667,
+      "p90_min": 4.172466666666667,
+      "sem_resposta": 2,
+      "sem_resposta_mediana_aberto_min": 290.6936666666667,
+      "aguardando_abertura": 0
+     },
+     "Jaqueline": {
+      "respondidos": 9,
+      "mediana_min": 28.691399999999998,
+      "p90_min": 76.03305666666668,
+      "sem_resposta": 1,
+      "sem_resposta_mediana_aberto_min": 347.2794,
+      "aguardando_abertura": 0
+     },
+     "Luana": {
+      "respondidos": 2,
+      "mediana_min": 2.9949916666666665,
+      "p90_min": 3.756425,
+      "sem_resposta": 0,
+      "sem_resposta_mediana_aberto_min": null,
+      "aguardando_abertura": 0
+     },
+     "Equipe": {
+      "respondidos": 58,
+      "mediana_min": 12.082291666666666,
+      "p90_min": 121.6243183333334,
+      "sem_resposta": 14,
+      "sem_resposta_mediana_aberto_min": 248.60924166666666,
+      "aguardando_abertura": 2
+     }
+    },
+    "TR": {
+     "Carine": {
+      "respondidos": 105,
+      "mediana_min": 3.4197333333333333,
+      "p90_min": 42.73583000000002,
+      "sem_resposta": 9,
+      "sem_resposta_mediana_aberto_min": 107.67675,
+      "aguardando_abertura": 1
+     },
+     "Douglas": {
+      "respondidos": 6,
+      "mediana_min": 18.355333333333334,
+      "p90_min": 92.21098333333333,
+      "sem_resposta": 2,
+      "sem_resposta_mediana_aberto_min": 397.378425,
+      "aguardando_abertura": 0
+     },
+     "Edimar": {
+      "respondidos": 89,
+      "mediana_min": 2.8249,
+      "p90_min": 55.812110000000104,
+      "sem_resposta": 7,
+      "sem_resposta_mediana_aberto_min": 70.91898333333333,
+      "aguardando_abertura": 1
+     },
+     "Fernando": {
+      "respondidos": 7,
+      "mediana_min": 15.9383,
+      "p90_min": 242.4070000000001,
+      "sem_resposta": 4,
+      "sem_resposta_mediana_aberto_min": 390.87136666666663,
+      "aguardando_abertura": 0
+     },
+     "Jaqueline": {
+      "respondidos": 31,
+      "mediana_min": 2.4671166666666666,
+      "p90_min": 27.690983333333335,
+      "sem_resposta": 7,
+      "sem_resposta_mediana_aberto_min": 413.10215,
+      "aguardando_abertura": 0
+     },
+     "Luana": {
+      "respondidos": 15,
+      "mediana_min": 11.103900000000001,
+      "p90_min": 220.8546033333333,
+      "sem_resposta": 1,
+      "sem_resposta_mediana_aberto_min": 152.53415,
+      "aguardando_abertura": 0
+     },
+     "Equipe": {
+      "respondidos": 253,
+      "mediana_min": 3.3731999999999998,
+      "p90_min": 57.015856666666686,
+      "sem_resposta": 30,
+      "sem_resposta_mediana_aberto_min": 165.55171666666666,
+      "aguardando_abertura": 2
+     }
+    }
+   }
+  },
+  "semana": {
+   "TPR": {
+    "Carine": {
+     "respondidos": 40,
+     "mediana_min": 24.116325000000003,
+     "p90_min": 96.52382833333338,
+     "sem_resposta": 13,
+     "sem_resposta_mediana_aberto_min": 1800.0,
+     "aguardando_abertura": 0
+    },
+    "Douglas": {
+     "respondidos": 5,
+     "mediana_min": 7.364066666666667,
+     "p90_min": 85.18012333333334,
+     "sem_resposta": 15,
+     "sem_resposta_mediana_aberto_min": 2794.63875,
+     "aguardando_abertura": 0
+    },
+    "Edimar": {
+     "respondidos": 62,
+     "mediana_min": 37.534483333333334,
+     "p90_min": 201.92376499999997,
+     "sem_resposta": 5,
+     "sem_resposta_mediana_aberto_min": 1800.0,
+     "aguardando_abertura": 0
+    },
+    "Fernando": {
+     "respondidos": 8,
+     "mediana_min": 156.98455833333335,
+     "p90_min": 473.2510433333333,
+     "sem_resposta": 13,
+     "sem_resposta_mediana_aberto_min": 1699.1219666666666,
+     "aguardando_abertura": 0
+    },
+    "Jaqueline": {
+     "respondidos": 32,
+     "mediana_min": 74.490325,
+     "p90_min": 222.48429666666686,
+     "sem_resposta": 3,
+     "sem_resposta_mediana_aberto_min": 1676.8986333333335,
+     "aguardando_abertura": 0
+    },
+    "Luana": {
+     "respondidos": 2,
+     "mediana_min": 255.87943333333334,
+     "p90_min": 329.1177666666666,
+     "sem_resposta": 1,
+     "sem_resposta_mediana_aberto_min": 831.82675,
+     "aguardando_abertura": 0
+    },
+    "Equipe": {
+     "respondidos": 149,
+     "mediana_min": 45.62786666666667,
+     "p90_min": 205.54492333333334,
+     "sem_resposta": 50,
+     "sem_resposta_mediana_aberto_min": 2114.5121333333336,
+     "aguardando_abertura": 0
+    }
+   },
+   "TR": {
+    "Carine": {
+     "respondidos": 267,
+     "mediana_min": 5.117133333333333,
+     "p90_min": 92.51005333333335,
+     "sem_resposta": 8,
+     "sem_resposta_mediana_aberto_min": 1667.601541666667,
+     "aguardando_abertura": 0
+    },
+    "Douglas": {
+     "respondidos": 26,
+     "mediana_min": 34.215266666666665,
+     "p90_min": 416.3691166666666,
+     "sem_resposta": 8,
+     "sem_resposta_mediana_aberto_min": 2176.2823666666663,
+     "aguardando_abertura": 0
+    },
+    "Edimar": {
+     "respondidos": 183,
+     "mediana_min": 7.0456666666666665,
+     "p90_min": 101.55694333333344,
+     "sem_resposta": 13,
+     "sem_resposta_mediana_aberto_min": 1800.0,
+     "aguardando_abertura": 0
+    },
+    "Fernando": {
+     "respondidos": 52,
+     "mediana_min": 2.6364583333333336,
+     "p90_min": 218.94916333333327,
+     "sem_resposta": 6,
+     "sem_resposta_mediana_aberto_min": 2278.5119083333334,
+     "aguardando_abertura": 0
+    },
+    "Jaqueline": {
+     "respondidos": 193,
+     "mediana_min": 4.649,
+     "p90_min": 241.91297333333367,
+     "sem_resposta": 5,
+     "sem_resposta_mediana_aberto_min": 2400.0,
+     "aguardando_abertura": 0
+    },
+    "Luana": {
+     "respondidos": 17,
+     "mediana_min": 137.41958333333332,
+     "p90_min": 568.0450333333333,
+     "sem_resposta": 1,
+     "sem_resposta_mediana_aberto_min": 635.1106833333332,
+     "aguardando_abertura": 0
+    },
+    "Equipe": {
+     "respondidos": 738,
+     "mediana_min": 5.692858333333334,
+     "p90_min": 175.6346633333335,
+     "sem_resposta": 41,
+     "sem_resposta_mediana_aberto_min": 2151.09555,
+     "aguardando_abertura": 0
+    }
+   }
+  },
+  "fora_expediente": {
+   "TPR": 22,
+   "TR": 159
+  },
+  "tpr_por_hora": {
+   "7": [
+    3,
+    55.2
+   ],
+   "8": [
+    8,
+    66.1
+   ],
+   "9": [
+    15,
+    80.9
+   ],
+   "10": [
+    29,
+    27.7
+   ],
+   "11": [
+    13,
+    37.7
+   ],
+   "12": [
+    15,
+    57.6
+   ],
+   "13": [
+    9,
+    77.9
+   ],
+   "14": [
+    12,
+    15.8
+   ],
+   "15": [
+    14,
+    12.4
+   ],
+   "16": [
+    10,
+    43.1
+   ],
+   "17": [
+    4,
+    45.0
+   ],
+   "18": [
+    7,
+    121.1
+   ],
+   "19": [
+    5,
+    73.5
+   ],
+   "20": [
+    4,
+    84.2
+   ],
+   "21": [
+    1,
+    49.7
+   ]
+  }
+ },
+ "sabado": {
+  "dias": [
+   "2026-11-21"
+  ],
+  "mensagens": [
+   [
+    "cliente",
+    509
+   ],
+   [
+    "Jaqueline",
+    184
+   ],
+   [
+    "Edimar",
+    132
+   ],
+   [
+    "Carine",
+    98
+   ],
+   [
+    "automação",
+    95
+   ],
+   [
+    "Douglas",
+    39
+   ],
+   [
+    "Fernando",
+    28
+   ],
+   [
+    "Luana",
+    15
+   ]
+  ]
+ },
+ "tags": {
+  "cards_criados_com_mensagem": 269,
+  "com_tag_tipo": 93,
+  "por_vendedor": {
+   "Douglas": [
+    21,
+    4
+   ],
+   "Jaqueline": [
+    46,
+    29
+   ],
+   "Edimar": [
+    73,
+    3
+   ],
+   "Fernando": [
+    27,
+    3
+   ],
+   "Luana": [
+    2,
+    0
+   ],
+   "Carine": [
+    100,
+    54
+   ]
+  },
+  "por_tag": [
+   [
+    "(sem tag de tipo)",
+    176,
+    19,
+    9388.73
+   ],
+   [
+    "BUQUES",
+    40,
+    15,
+    1733.99
+   ],
+   [
+    "FORRAÇÃO",
+    13,
+    1,
+    200.0
+   ],
+   [
+    "PLANTAS ORMAMENTAIS",
+    8,
+    2,
+    169.9
+   ],
+   [
+    "FRUTÍFERAS",
+    6,
+    0,
+    0.0
+   ],
+   [
+    "CEDROS",
+    4,
+    0,
+    0.0
+   ],
+   [
+    "FLOR DE CORTE",
+    4,
+    1,
+    55.0
+   ],
+   [
+    "FLOR DE PRESENTE",
+    4,
+    2,
+    148.0
+   ],
+   [
+    "TERRA / SUBSTRATO",
+    3,
+    1,
+    119.58
+   ],
+   [
+    "PEDRA",
+    3,
+    0,
+    0.0
+   ],
+   [
+    "GRAMA",
+    2,
+    1,
+    200.0
+   ],
+   [
+    "EUCALIPTO",
+    2,
+    1,
+    74.5
+   ],
+   [
+    "FOLHAGENS",
+    2,
+    2,
+    94.0
+   ],
+   [
+    "ARVORES DE SOMBRA",
+    1,
+    0,
+    0.0
+   ],
+   [
+    "CESTA DE CAFÉ",
+    1,
+    0,
+    0.0
+   ],
+   [
+    "ADUBOS",
+    1,
+    0,
+    0.0
+   ]
+  ]
+ },
+ "carga": {
+  "serie": {
+   "21/10": {
+    "Edimar": 72,
+    "Carine": 26,
+    "Douglas": 15,
+    "sem dono": 1,
+    "Fernando": 9,
+    "Luana": 3,
+    "Jaqueline": 2
+   },
+   "22/10": {
+    "Carine": 38,
+    "Douglas": 26,
+    "Edimar": 80,
+    "Luana": 10,
+    "Fernando": 6,
+    "sem dono": 1,
+    "Jaqueline": 2
+   },
+   "23/10": {
+    "Carine": 41,
+    "Edimar": 88,
+    "Douglas": 30,
+    "Luana": 1,
+    "Fernando": 6,
+    "sem dono": 1,
+    "Jaqueline": 2
+   },
+   "26/10": {
+    "Douglas": 44,
+    "Carine": 32,
+    "Edimar": 101,
+    "Luana": 6,
+    "Fernando": 9,
+    "sem dono": 1,
+    "Jaqueline": 2
+   },
+   "27/10": {
+    "Edimar": 96,
+    "Carine": 28,
+    "Douglas": 31,
+    "Luana": 10,
+    "Fernando": 10,
+    "sem dono": 1,
+    "Jaqueline": 2
+   },
+   "28/10": {
+    "Carine": 46,
+    "Edimar": 91,
+    "Fernando": 12,
+    "Douglas": 38,
+    "Luana": 10,
+    "sem dono": 1,
+    "Jaqueline": 2
+   },
+   "29/10": {
+    "Carine": 59,
+    "Edimar": 86,
+    "Douglas": 37,
+    "Luana": 15,
+    "Fernando": 14,
+    "sem dono": 2,
+    "Jaqueline": 2
+   },
+   "30/10": {
+    "Carine": 69,
+    "Douglas": 47,
+    "Edimar": 104,
+    "Luana": 11,
+    "Fernando": 14,
+    "sem dono": 2,
+    "Jaqueline": 2
+   },
+   "02/11": {
+    "Edimar": 104,
+    "Fernando": 21,
+    "Douglas": 28,
+    "Carine": 43,
+    "Luana": 8
+   },
+   "03/11": {
+    "Douglas": 39,
+    "Fernando": 12,
+    "Carine": 36,
+    "Edimar": 126,
+    "Luana": 12
+   },
+   "04/11": {
+    "Luana": 11,
+    "Carine": 41,
+    "Edimar": 64,
+    "Douglas": 48,
+    "Fernando": 9
+   },
+   "05/11": {
+    "Douglas": 56,
+    "Carine": 37,
+    "Edimar": 71,
+    "Luana": 15,
+    "Fernando": 15,
+    "Jaqueline": 3
+   },
+   "06/11": {
+    "Carine": 45,
+    "Edimar": 77,
+    "Douglas": 62,
+    "Fernando": 17,
+    "Luana": 19,
+    "sem dono": 1,
+    "Jaqueline": 4
+   },
+   "09/11": {
+    "Douglas": 72,
+    "Edimar": 76,
+    "Jaqueline": 7,
+    "Carine": 37,
+    "Luana": 9,
+    "Fernando": 24
+   },
+   "10/11": {
+    "Carine": 34,
+    "Fernando": 20,
+    "Edimar": 83,
+    "Douglas": 73,
+    "Luana": 10,
+    "Jaqueline": 3,
+    "sem dono": 4,
+    "user 12107": 1
+   },
+   "11/11": {
+    "Carine": 24,
+    "Edimar": 70,
+    "Douglas": 48,
+    "Fernando": 25,
+    "sem dono": 9,
+    "Luana": 9,
+    "Jaqueline": 3,
+    "user 12107": 1
+   },
+   "12/11": {
+    "Jaqueline": 8,
+    "Carine": 26,
+    "Douglas": 30,
+    "Edimar": 69,
+    "Fernando": 29,
+    "sem dono": 11,
+    "Luana": 9,
+    "user 12107": 1
+   },
+   "13/11": {
+    "Carine": 26,
+    "Edimar": 76,
+    "Douglas": 32,
+    "Jaqueline": 12,
+    "Fernando": 20,
+    "sem dono": 11,
+    "Luana": 3,
+    "user 12107": 1
+   },
+   "16/11": {
+    "Jaqueline": 19,
+    "Fernando": 15,
+    "Edimar": 81,
+    "Carine": 19,
+    "sem dono": 1,
+    "Douglas": 29
+   },
+   "17/11": {
+    "Edimar": 76,
+    "Carine": 26,
+    "Douglas": 26,
+    "Fernando": 14,
+    "Jaqueline": 21,
+    "sem dono": 1
+   },
+   "18/11": {
+    "Carine": 42,
+    "Edimar": 78,
+    "Jaqueline": 16,
+    "Douglas": 24,
+    "Fernando": 14
+   },
+   "19/11": {
+    "Edimar": 79,
+    "Jaqueline": 27,
+    "Carine": 40,
+    "Douglas": 30,
+    "sem dono": 5,
+    "Fernando": 16
+   },
+   "23/11": {
+    "Jaqueline": 54,
+    "Douglas": 26,
+    "Edimar": 69,
+    "Carine": 28,
+    "Fernando": 15,
+    "Luana": 1
+   },
+   "24/11": {
+    "Jaqueline": 42,
+    "Carine": 36,
+    "Edimar": 69,
+    "Douglas": 24,
+    "Luana": 2,
+    "Fernando": 17
+   },
+   "25/11": {
+    "Carine": 22,
+    "Fernando": 23,
+    "sem dono": 1,
+    "Douglas": 21,
+    "Edimar": 85,
+    "Jaqueline": 38,
+    "Luana": 8
+   },
+   "26/11": {
+    "Edimar": 89,
+    "Jaqueline": 36,
+    "Carine": 32,
+    "Douglas": 17,
+    "Fernando": 25,
+    "Luana": 4,
+    "sem dono": 1
+   },
+   "27/11": {
+    "Edimar": 103,
+    "Carine": 49,
+    "Jaqueline": 39,
+    "Fernando": 20,
+    "Luana": 5,
+    "Douglas": 9,
+    "sem dono": 1
+   }
+  },
+  "agora": [
+   [
+    "Edimar",
+    117
+   ],
+   [
+    "Carine",
+    55
+   ],
+   [
+    "Jaqueline",
+    45
+   ],
+   [
+    "Fernando",
+    20
+   ],
+   [
+    "Douglas",
+    12
+   ],
+   [
+    "Luana",
+    2
+   ],
+   [
+    "sem dono",
+    1
+   ]
+  ]
+ },
+ "movimento_diarios": {
+  "2026-11-23": 153,
+  "2026-11-24": 108,
+  "2026-11-25": 99,
+  "2026-11-26": 92,
+  "2026-11-27": 93
+ }
+}
