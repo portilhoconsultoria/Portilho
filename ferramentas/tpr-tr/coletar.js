@@ -12,7 +12,9 @@ const OUT = process.argv[3];
 (async () => {
   const t0 = Date.now(); let calls = 0, bytes = 0;
   const { ctx, page } = await open();
-  await personify(page); await installApi(page);
+  let personificado = false;
+  try {
+  await personify(page); personificado = true; await installApi(page);
   const get = async p => { calls++; const r = await page.evaluate(p => window.__apiGet(p), p); bytes += r.body.length; if (r.status !== 200) throw new Error(r.status + ' ' + p); return JSON.parse(r.body); };
   const cards = [];
   for (const step of STEPS) {
@@ -26,11 +28,14 @@ const OUT = process.argv[3];
   }
   const tickets = [...new Set(cards.flatMap(c => c.ticketIds || []))];
   const inteiro = new Set(cards.filter(c => FECHA.has(c.step)).flatMap(c => c.ticketIds || []));
-  const msgs = {};
+  const msgs = {}; const falhas = [];
+  // 403/erro num ticket isolado (01/12: ticket 7336448, página 2) não derruba a coleta: tenta de novo uma vez e segue
+  const getMsg = async p => { try { return await get(p); } catch (e) { await page.waitForTimeout(3000); try { return await get(p); } catch (e2) { falhas.push(e2.message); if (falhas.length > 30) throw new Error('falhas demais: ' + falhas.slice(-3).join(' | ')); return null; } } };
   for (const [i, t] of tickets.entries()) {
     const all = [];
     for (let pg = 1; pg < 200; pg++) {
-      const d = await get(`/messages/${t}?pageNumber=${pg}`);
+      const d = await getMsg(`/messages/${t}?pageNumber=${pg}`);
+      if (!d) break;
       const ms = d.messages || [];
       all.push(...ms.map(m => ({ id: m.id, at: m.createdAt, fromMe: m.fromMe, userId: m.userId, sys: m.sendBySystem, ai: m.generatedByAi, colAuto: m.columnAutomationId, flow: m.automationFlowExecutionId, type: m.mediaType, deleted: m.isDeleted, body: (m.body || '').slice(0, 400) })));
       if (!d.hasMore || !ms.length || (!inteiro.has(t) && ms.reduce((a, m) => Math.min(a, new Date(m.createdAt)), Infinity) < CTX) || (inteiro.has(t) && pg >= 25)) break;
@@ -41,9 +46,13 @@ const OUT = process.argv[3];
   fs.mkdirSync(OUT, { recursive: true });
   fs.writeFileSync(OUT + '/cards.json', JSON.stringify(cards));
   fs.writeFileSync(OUT + '/mensagens.json', JSON.stringify(msgs));
-  const back = await unpersonify(page);
-  const meta = { desde: DESDE, coletadoEm: new Date(), segundos: Math.round((Date.now() - t0) / 1000), chamadas: calls, bytesRecebidos: bytes, cards: cards.length, tickets: tickets.length, mensagens: Object.values(msgs).reduce((a, m) => a + m.length, 0), empresaAoFinal: back };
+  const back = await unpersonify(page); personificado = false;
+  const meta = { falhas, desde: DESDE, coletadoEm: new Date(), segundos: Math.round((Date.now() - t0) / 1000), chamadas: calls, bytesRecebidos: bytes, cards: cards.length, tickets: tickets.length, mensagens: Object.values(msgs).reduce((a, m) => a + m.length, 0), empresaAoFinal: back };
   fs.writeFileSync(OUT + '/meta.json', JSON.stringify(meta, null, 1));
   console.log(JSON.stringify(meta));
   await ctx.close();
+  } finally {
+    // nunca deixar a conta presa na Verdes (01/12: coleta abortou e a conta ficou em 7078)
+    if (personificado) { try { console.error('desfazendo personificação:', await unpersonify(page)); } catch (e) { console.error('ERRO ao desfazer personificação', e.message); } }
+  }
 })().catch(e => { console.error('ERRO', e.message); process.exit(1); });

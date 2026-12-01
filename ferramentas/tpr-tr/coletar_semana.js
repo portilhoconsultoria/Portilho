@@ -10,7 +10,9 @@ const ini = new Date(INI + 'T03:00:00Z'), fim = new Date(FIM + 'T03:00:00Z');
 (async () => {
   const t0 = Date.now(); let calls = 0;
   const { ctx, page } = await open();
-  await personify(page); await installApi(page);
+  let personificado = false;
+  try {
+  await personify(page); personificado = true; await installApi(page);
   const get = async p => { calls++; const r = await page.evaluate(p => window.__apiGet(p), p); if (r.status !== 200) throw new Error(r.status + ' ' + p); return JSON.parse(r.body); };
   // 1. negócios: pageSize tem teto 40; o filtro por etapa é ignorado — pagina tudo
   const neg = [];
@@ -51,9 +53,12 @@ const ini = new Date(INI + 'T03:00:00Z'), fim = new Date(FIM + 'T03:00:00Z');
   fs.writeFileSync(OUT + '/notas.json', JSON.stringify(notas));
   fs.writeFileSync(OUT + '/contatos.json', JSON.stringify(contatos));
   fs.writeFileSync(OUT + '/acompanhar.json', JSON.stringify(acompanhar));
-  const back = await unpersonify(page);
+  const back = await unpersonify(page); personificado = false;
   const meta = { dia: DIA, coletadoEm: new Date(), segundos: Math.round((Date.now() - t0) / 1000), chamadas: calls, negocios: neg.length, agendamentos: ag.length, cardsComNotasLidas: alvo.length, empresaAoFinal: back };
   fs.writeFileSync(OUT + '/meta_semana.json', JSON.stringify(meta, null, 1));
   console.log(JSON.stringify(meta));
   await ctx.close();
+  } finally {
+    if (personificado) { try { console.error('desfazendo personificação:', await unpersonify(page)); } catch (e) { console.error('ERRO ao desfazer personificação', e.message); } }
+  }
 })().catch(e => { console.error('ERRO', e.message); process.exit(1); });
