@@ -339,3 +339,7 @@ Perguntas a fazer ao suporte do DKW quando o ambiente de um cliente ainda não f
 Conferir também que os **quatro estados** aparecem em Ações (venda ganha, venda perdida, incógnita, não comercial) e que existe tag para cada tipo de atendimento (em 22/10 faltava PAISAGISMO).
 
 > **Princípio que organiza o checklist:** regra que só serve ao gestor não se sustenta por disciplina. Antes de pedir comportamento novo, procurar o botão que faz aquilo acontecer sozinho. Foi assim que o encerramento por Ações resolveu, numa tarde, o que quatro semanas de cobrança não tinham resolvido — em 21/10, 43 de 56 encerramentos já passaram por ele.
+
+## 4-1000. DECISÕES DE 02/12/2026 (Jhonatan)
+- **Dados de cliente no repositório: LIBERADO.** Relatórios, dados_edicao, pendências e coletas com nome, telefone e trecho de conversa de cliente vão para o repositório privado `portilhoconsultoria/portilho`, com commit e push normais. A autorização é do Jhonatan, que assume o risco.
+- **Todo PDF gerado vai também para o Jhonatan na conversa**, como anexo para download: `SendUserFile` com `display: "attach"`. Ele não consegue abrir os arquivos .md pelo app. Vale para o diário, as pendências, o semanal, o mensal e as análises avulsas. O PDF também fica salvo no repositório, ao lado do .md.
