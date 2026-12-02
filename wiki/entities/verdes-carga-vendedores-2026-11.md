@@ -51,3 +51,20 @@ Contratar se, **com o rodízio já corrigido**, por 2 semanas seguidas:
 - clientes novos sem resposta acima de 15% do dia.
 
 **Dezembro (Natal)** deve subir o volume. A tendência de +30% por semana em novembro sugere isso, mas não há série do ano anterior para confirmar. Alternativa mais barata do que contratar: reforço temporário de 15/12 a 24/12 e/ou plantão até 19h. Medir na semana de 07/12.
+
+## Transferências entre vendedores (pergunta do Jhonatan, 02/12)
+
+Método: card novo de novembro com resposta humana (709). Compara quem deu a 1ª mensagem com o dono atual. Também lê as notas com "passei para" ou "responsável pelo setor".
+
+- Houve troca de vendedor em 120 cards (17%).
+- Quem repassa, sobre o que respondeu primeiro:
+  - Edimar 26 de 190 (14%): Carine 12, Douglas 6, Fernando 4, Jaqueline 3, Luana 1;
+  - Jaqueline 22 de 123 (18%): Carine 12, Edimar 5, Fernando 4;
+  - Carine 14 de 234 (6%);
+  - Douglas 42 de 119 (35%): Jaqueline 16, Carine 14, Edimar 8.
+- **A Carine recebe a maior parte dos repasses (42).**
+- O Edimar anotou 10 vezes "passei para o responsável pelo setor" (jardim com mão de obra e plantio, orçamento fora do WhatsApp). O card fica no nome dele e vai para a Incógnita.
+- **Ponto cego:** card repassado antes de qualquer resposta não deixa rastro na conversa, porque o CRM guarda só o dono atual. O histórico de transferências existe no DKW, mas o coletor não lê. Os números acima são o mínimo.
+- Regras sugeridas:
+  - repasse de cliente de flores vai para quem tem folga no rodízio, não para a Carine;
+  - toda transferência leva uma nota no card dizendo para quem e por quê.
