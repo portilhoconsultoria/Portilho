@@ -96,13 +96,16 @@ def main(d, ini, fim, diarios):
                     "por_dia": {x: sum(1 for n in nw if dia(n["createdAt"]) == x) for x in dias}}
 
     # 6. tempo de resposta: dia a dia e semana (expediente seg–sex) + sábado em hora corrida
+    # semana = soma dos dias úteis (03/12: antes pegava dias[0]..dias[4]; com início no sábado cobria sáb–qua e perdia qui/sex)
     td = {}
+    evw, foraw = [], Counter()
     for x in dias:
         if datetime.fromisoformat(x).weekday() > 4:
             continue
         ev, fora, _ = tpr_tr.main(d, x, x)
         td[x] = tpr_tr.resumo(ev)
-    evw, foraw, _ = tpr_tr.main(d, dias[0], min(dias[-1], dias[4]))
+        evw.extend(ev)
+        foraw.update(dict(fora))
     out["tempo_resposta"] = {"por_dia": td, "semana": tpr_tr.resumo(evw), "fora_expediente": dict(foraw)}
     # por hora de chegada (TPR da semana): mediana por faixa
     hora = defaultdict(list)
