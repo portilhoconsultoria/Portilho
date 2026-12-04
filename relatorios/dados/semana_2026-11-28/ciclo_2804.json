@@ -1,0 +1,1468 @@
+{
+ "periodo": [
+  "2026-11-28",
+  "2026-12-04"
+ ],
+ "total": {
+  "vendas": 120,
+  "valor": 23419.97,
+  "mediana_horas": 83.9,
+  "faixas": {
+   "mesmo dia": 35,
+   "1 a 3 dias": 20,
+   "4 a 7 dias": 27,
+   "mais de 7 dias": 38
+  }
+ },
+ "por_categoria": {
+  "BUQUES": {
+   "vendas": 38,
+   "valor": 4453.05,
+   "mediana_horas": 17.8,
+   "faixas": {
+    "mesmo dia": 23,
+    "1 a 3 dias": 4,
+    "4 a 7 dias": 7,
+    "mais de 7 dias": 4
+   }
+  },
+  "CEDROS": {
+   "vendas": 4,
+   "valor": 244.89,
+   "mediana_horas": 121.2,
+   "faixas": {
+    "mesmo dia": 0,
+    "1 a 3 dias": 1,
+    "4 a 7 dias": 2,
+    "mais de 7 dias": 1
+   }
+  },
+  "EUCALIPTO": {
+   "vendas": 7,
+   "valor": 1776.39,
+   "mediana_horas": 140.2,
+   "faixas": {
+    "mesmo dia": 0,
+    "1 a 3 dias": 3,
+    "4 a 7 dias": 2,
+    "mais de 7 dias": 2
+   }
+  },
+  "FLOR DE CORTE": {
+   "vendas": 1,
+   "valor": 55.0,
+   "mediana_horas": 93.8,
+   "faixas": {
+    "mesmo dia": 0,
+    "1 a 3 dias": 0,
+    "4 a 7 dias": 1,
+    "mais de 7 dias": 0
+   }
+  },
+  "FLOR DE PRESENTE": {
+   "vendas": 2,
+   "valor": 75.0,
+   "mediana_horas": 394.9,
+   "faixas": {
+    "mesmo dia": 1,
+    "1 a 3 dias": 0,
+    "4 a 7 dias": 0,
+    "mais de 7 dias": 1
+   }
+  },
+  "FOLHAGENS": {
+   "vendas": 4,
+   "valor": 338.0,
+   "mediana_horas": 108.6,
+   "faixas": {
+    "mesmo dia": 2,
+    "1 a 3 dias": 0,
+    "4 a 7 dias": 0,
+    "mais de 7 dias": 2
+   }
+  },
+  "FORRAÇÃO": {
+   "vendas": 20,
+   "valor": 2055.76,
+   "mediana_horas": 61.9,
+   "faixas": {
+    "mesmo dia": 6,
+    "1 a 3 dias": 5,
+    "4 a 7 dias": 2,
+    "mais de 7 dias": 7
+   }
+  },
+  "FRUTÍFERAS": {
+   "vendas": 2,
+   "valor": 1662.0,
+   "mediana_horas": 124.5,
+   "faixas": {
+    "mesmo dia": 0,
+    "1 a 3 dias": 0,
+    "4 a 7 dias": 1,
+    "mais de 7 dias": 1
+   }
+  },
+  "GRAMA": {
+   "vendas": 13,
+   "valor": 3576.65,
+   "mediana_horas": 193.9,
+   "faixas": {
+    "mesmo dia": 0,
+    "1 a 3 dias": 0,
+    "4 a 7 dias": 5,
+    "mais de 7 dias": 8
+   }
+  },
+  "PEDRA": {
+   "vendas": 2,
+   "valor": 418.0,
+   "mediana_horas": 301.3,
+   "faixas": {
+    "mesmo dia": 0,
+    "1 a 3 dias": 1,
+    "4 a 7 dias": 0,
+    "mais de 7 dias": 1
+   }
+  },
+  "PLANTAS ORMAMENTAIS": {
+   "vendas": 6,
+   "valor": 1074.89,
+   "mediana_horas": 54.7,
+   "faixas": {
+    "mesmo dia": 2,
+    "1 a 3 dias": 1,
+    "4 a 7 dias": 2,
+    "mais de 7 dias": 1
+   }
+  },
+  "TERRA / SUBSTRATO": {
+   "vendas": 1,
+   "valor": 51.5,
+   "mediana_horas": 25.3,
+   "faixas": {
+    "mesmo dia": 0,
+    "1 a 3 dias": 1,
+    "4 a 7 dias": 0,
+    "mais de 7 dias": 0
+   }
+  },
+  "sem tag de tipo": {
+   "vendas": 20,
+   "valor": 7638.84,
+   "mediana_horas": 204.7,
+   "faixas": {
+    "mesmo dia": 1,
+    "1 a 3 dias": 4,
+    "4 a 7 dias": 5,
+    "mais de 7 dias": 10
+   }
+  }
+ },
+ "por_origem": {
+  "Anúncio": {
+   "vendas": 22,
+   "valor": 3751.52,
+   "mediana_horas": 58.2,
+   "faixas": {
+    "mesmo dia": 9,
+    "1 a 3 dias": 3,
+    "4 a 7 dias": 5,
+    "mais de 7 dias": 5
+   }
+  },
+  "Instagram/Facebook": {
+   "vendas": 3,
+   "valor": 439.8,
+   "mediana_horas": 82.3,
+   "faixas": {
+    "mesmo dia": 0,
+    "1 a 3 dias": 1,
+    "4 a 7 dias": 2,
+    "mais de 7 dias": 0
+   }
+  },
+  "WhatsApp direto": {
+   "vendas": 28,
+   "valor": 4546.76,
+   "mediana_horas": 23.9,
+   "faixas": {
+    "mesmo dia": 14,
+    "1 a 3 dias": 9,
+    "4 a 7 dias": 5,
+    "mais de 7 dias": 0
+   }
+  },
+  "conversa anterior ao período": {
+   "vendas": 66,
+   "valor": 14613.22,
+   "mediana_horas": 166.8,
+   "faixas": {
+    "mesmo dia": 12,
+    "1 a 3 dias": 7,
+    "4 a 7 dias": 15,
+    "mais de 7 dias": 32
+   }
+  },
+  "sem conversa": {
+   "vendas": 1,
+   "valor": 68.67,
+   "mediana_horas": 569.7,
+   "faixas": {
+    "mesmo dia": 0,
+    "1 a 3 dias": 0,
+    "4 a 7 dias": 0,
+    "mais de 7 dias": 1
+   }
+  }
+ },
+ "follow_up": {
+  "com": {
+   "vendas": 43,
+   "valor": 11145.87,
+   "mediana_horas": 188.1,
+   "faixas": {
+    "mesmo dia": 0,
+    "1 a 3 dias": 3,
+    "4 a 7 dias": 17,
+    "mais de 7 dias": 23
+   }
+  },
+  "sem": {
+   "vendas": 77,
+   "valor": 12274.1,
+   "mediana_horas": 25.8,
+   "faixas": {
+    "mesmo dia": 35,
+    "1 a 3 dias": 17,
+    "4 a 7 dias": 10,
+    "mais de 7 dias": 15
+   }
+  }
+ },
+ "coorte_por_origem": {
+  "sem conversa": {
+   "novos": 4,
+   "venda": 0
+  },
+  "WhatsApp direto": {
+   "novos": 137,
+   "venda": 28
+  },
+  "Instagram/Facebook": {
+   "novos": 43,
+   "venda": 3
+  },
+  "Anúncio": {
+   "novos": 68,
+   "venda": 12
+  },
+  "conversa anterior ao período": {
+   "novos": 77,
+   "venda": 13
+  }
+ },
+ "vendas": [
+  {
+   "card": 4009257,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 140.0,
+   "ciclo_horas": 6.3,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10257898,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 716.0,
+   "ciclo_horas": 27.5,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 8835450,
+   "vendedor": "Edimar",
+   "categoria": "EUCALIPTO",
+   "valor": 695.0,
+   "ciclo_horas": 26.5,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10192434,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 130.0,
+   "ciclo_horas": 69.9,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": true
+  },
+  {
+   "card": 10266000,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 184.0,
+   "ciclo_horas": 22.6,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10242120,
+   "vendedor": "Edimar",
+   "categoria": "EUCALIPTO",
+   "valor": 254.0,
+   "ciclo_horas": 30.7,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10288211,
+   "vendedor": "Douglas",
+   "categoria": "BUQUES",
+   "valor": 65.0,
+   "ciclo_horas": 0.6,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10007313,
+   "vendedor": "Douglas",
+   "categoria": "FLOR DE PRESENTE",
+   "valor": 45.0,
+   "ciclo_horas": 0.6,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10283118,
+   "vendedor": "Douglas",
+   "categoria": "BUQUES",
+   "valor": 233.14,
+   "ciclo_horas": 2.6,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10151589,
+   "vendedor": "Fernando",
+   "categoria": "BUQUES",
+   "valor": 180.0,
+   "ciclo_horas": 85.5,
+   "pela_conversa": true,
+   "origem": "Instagram/Facebook",
+   "follow_up": true
+  },
+  {
+   "card": 10272246,
+   "vendedor": "Fernando",
+   "categoria": "BUQUES",
+   "valor": 180.0,
+   "ciclo_horas": 82.3,
+   "pela_conversa": true,
+   "origem": "Instagram/Facebook",
+   "follow_up": true
+  },
+  {
+   "card": 5896057,
+   "vendedor": "Edimar",
+   "categoria": "FRUTÍFERAS",
+   "valor": 1590.0,
+   "ciclo_horas": 173.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 2719892,
+   "vendedor": "Edimar",
+   "categoria": "GRAMA",
+   "valor": 250.0,
+   "ciclo_horas": 165.7,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 9160799,
+   "vendedor": "Carine",
+   "categoria": "GRAMA",
+   "valor": 39.99,
+   "ciclo_horas": 694.3,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 10160110,
+   "vendedor": "Jaqueline",
+   "categoria": "FORRAÇÃO",
+   "valor": 79.8,
+   "ciclo_horas": 71.1,
+   "pela_conversa": true,
+   "origem": "Instagram/Facebook",
+   "follow_up": true
+  },
+  {
+   "card": 2935107,
+   "vendedor": "Jaqueline",
+   "categoria": "TERRA / SUBSTRATO",
+   "valor": 51.5,
+   "ciclo_horas": 25.3,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 7832139,
+   "vendedor": "Jaqueline",
+   "categoria": "FORRAÇÃO",
+   "valor": 74.98,
+   "ciclo_horas": 25.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10191479,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 153.26,
+   "ciclo_horas": 46.5,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 10263350,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 130.0,
+   "ciclo_horas": 3.6,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10262515,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 130.0,
+   "ciclo_horas": 3.5,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 6466685,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 130.0,
+   "ciclo_horas": 3.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10194603,
+   "vendedor": "Edimar",
+   "categoria": "GRAMA",
+   "valor": 154.0,
+   "ciclo_horas": 160.0,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": true
+  },
+  {
+   "card": 10257077,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 507.0,
+   "ciclo_horas": 364.2,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 2219913,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 130.0,
+   "ciclo_horas": 25.8,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 10247542,
+   "vendedor": "Jaqueline",
+   "categoria": "PLANTAS ORMAMENTAIS",
+   "valor": 0.0,
+   "ciclo_horas": 72.2,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10115988,
+   "vendedor": "Jaqueline",
+   "categoria": "PLANTAS ORMAMENTAIS",
+   "valor": 40.0,
+   "ciclo_horas": 72.1,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10076334,
+   "vendedor": "Jaqueline",
+   "categoria": "CEDROS",
+   "valor": 150.0,
+   "ciclo_horas": 121.5,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 10224680,
+   "vendedor": "Jaqueline",
+   "categoria": "PLANTAS ORMAMENTAIS",
+   "valor": 114.9,
+   "ciclo_horas": 16.0,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10170995,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 100.0,
+   "ciclo_horas": 28.0,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10206957,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 350.0,
+   "ciclo_horas": 102.5,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10227054,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 100.0,
+   "ciclo_horas": 6.0,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 10211388,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 100.0,
+   "ciclo_horas": 5.9,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 7928011,
+   "vendedor": "Edimar",
+   "categoria": "GRAMA",
+   "valor": 58.71,
+   "ciclo_horas": 193.9,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 10203880,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 110.0,
+   "ciclo_horas": 7.4,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 2418414,
+   "vendedor": "Carine",
+   "categoria": "FORRAÇÃO",
+   "valor": 70.0,
+   "ciclo_horas": 30.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10077305,
+   "vendedor": "Carine",
+   "categoria": "FORRAÇÃO",
+   "valor": 30.0,
+   "ciclo_horas": 102.2,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": true
+  },
+  {
+   "card": 10079180,
+   "vendedor": "Carine",
+   "categoria": "sem tag de tipo",
+   "valor": 327.0,
+   "ciclo_horas": 100.3,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10010241,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 913.8,
+   "ciclo_horas": 146.7,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 10195358,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 90.0,
+   "ciclo_horas": 17.9,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 10212007,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 188.0,
+   "ciclo_horas": 2.9,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 10220099,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 110.0,
+   "ciclo_horas": 17.7,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 2548908,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 116.0,
+   "ciclo_horas": 17.5,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 10195632,
+   "vendedor": "Jaqueline",
+   "categoria": "FORRAÇÃO",
+   "valor": 30.0,
+   "ciclo_horas": 12.8,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10201835,
+   "vendedor": "Carine",
+   "categoria": "FORRAÇÃO",
+   "valor": 38.0,
+   "ciclo_horas": 2.5,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10206495,
+   "vendedor": "Jaqueline",
+   "categoria": "FORRAÇÃO",
+   "valor": 0.0,
+   "ciclo_horas": 13.3,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 9952348,
+   "vendedor": "Carine",
+   "categoria": "FORRAÇÃO",
+   "valor": 40.0,
+   "ciclo_horas": 262.9,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9105007,
+   "vendedor": "Edimar",
+   "categoria": "GRAMA",
+   "valor": 508.5,
+   "ciclo_horas": 336.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 7827805,
+   "vendedor": "Carine",
+   "categoria": "EUCALIPTO",
+   "valor": 40.0,
+   "ciclo_horas": 1384.5,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 6307723,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 90.0,
+   "ciclo_horas": 2806.4,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10153979,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 92.67,
+   "ciclo_horas": 10.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10180190,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 555.0,
+   "ciclo_horas": 267.0,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": true
+  },
+  {
+   "card": 10114509,
+   "vendedor": "Jaqueline",
+   "categoria": "CEDROS",
+   "valor": 54.9,
+   "ciclo_horas": 28.2,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10123367,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 90.0,
+   "ciclo_horas": 25.2,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": true
+  },
+  {
+   "card": 10121957,
+   "vendedor": "Jaqueline",
+   "categoria": "FORRAÇÃO",
+   "valor": 39.9,
+   "ciclo_horas": 25.4,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10154896,
+   "vendedor": "Jaqueline",
+   "categoria": "FORRAÇÃO",
+   "valor": 599.5,
+   "ciclo_horas": 5.2,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 9728956,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 1356.0,
+   "ciclo_horas": 314.5,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9820258,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 555.0,
+   "ciclo_horas": 262.6,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": true
+  },
+  {
+   "card": 10046745,
+   "vendedor": "Edimar",
+   "categoria": "GRAMA",
+   "valor": 99.75,
+   "ciclo_horas": 360.6,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9298251,
+   "vendedor": "Edimar",
+   "categoria": "FORRAÇÃO",
+   "valor": 584.0,
+   "ciclo_horas": 645.0,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9915588,
+   "vendedor": "Edimar",
+   "categoria": "PLANTAS ORMAMENTAIS",
+   "valor": 399.0,
+   "ciclo_horas": 169.8,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 2232147,
+   "vendedor": "Carine",
+   "categoria": "FORRAÇÃO",
+   "valor": 40.0,
+   "ciclo_horas": 0.7,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10157821,
+   "vendedor": "Edimar",
+   "categoria": "GRAMA",
+   "valor": 154.0,
+   "ciclo_horas": 106.4,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": true
+  },
+  {
+   "card": 10078967,
+   "vendedor": "Jaqueline",
+   "categoria": "PEDRA",
+   "valor": 110.0,
+   "ciclo_horas": 71.7,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10037716,
+   "vendedor": "Edimar",
+   "categoria": "GRAMA",
+   "valor": 154.0,
+   "ciclo_horas": 105.2,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": true
+  },
+  {
+   "card": 2430471,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 74.86,
+   "ciclo_horas": 3043.6,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10079873,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 337.62,
+   "ciclo_horas": 69.8,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 2429521,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 20.0,
+   "ciclo_horas": 16.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10076420,
+   "vendedor": "Carine",
+   "categoria": "sem tag de tipo",
+   "valor": 70.0,
+   "ciclo_horas": 71.8,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 7792717,
+   "vendedor": "Carine",
+   "categoria": "FLOR DE PRESENTE",
+   "valor": 30.0,
+   "ciclo_horas": 789.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 10105320,
+   "vendedor": "Edimar",
+   "categoria": "FOLHAGENS",
+   "valor": 240.0,
+   "ciclo_horas": 10.8,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10075374,
+   "vendedor": "Edimar",
+   "categoria": "EUCALIPTO",
+   "valor": 330.0,
+   "ciclo_horas": 58.2,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10033680,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 50.0,
+   "ciclo_horas": 94.0,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10076441,
+   "vendedor": "Carine",
+   "categoria": "FORRAÇÃO",
+   "valor": 20.0,
+   "ciclo_horas": 52.7,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10042609,
+   "vendedor": "Jaqueline",
+   "categoria": "FORRAÇÃO",
+   "valor": 19.99,
+   "ciclo_horas": 76.4,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": true
+  },
+  {
+   "card": 9857048,
+   "vendedor": "Jaqueline",
+   "categoria": "FORRAÇÃO",
+   "valor": 199.6,
+   "ciclo_horas": 188.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 10075804,
+   "vendedor": "Edimar",
+   "categoria": "EUCALIPTO",
+   "valor": 126.0,
+   "ciclo_horas": 165.5,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 4755107,
+   "vendedor": "Edimar",
+   "categoria": "FRUTÍFERAS",
+   "valor": 72.0,
+   "ciclo_horas": 76.0,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10122151,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 65.0,
+   "ciclo_horas": 167.8,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9755517,
+   "vendedor": "Edimar",
+   "categoria": "GRAMA",
+   "valor": 1057.0,
+   "ciclo_horas": 267.5,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 10118656,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 100.0,
+   "ciclo_horas": 2.1,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 9967781,
+   "vendedor": "Carine",
+   "categoria": "GRAMA",
+   "valor": 120.0,
+   "ciclo_horas": 117.7,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 6902555,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 45.0,
+   "ciclo_horas": 290.0,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 10007848,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 147.28,
+   "ciclo_horas": 95.9,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 5277747,
+   "vendedor": "Jaqueline",
+   "categoria": "CEDROS",
+   "valor": 0.0,
+   "ciclo_horas": 120.8,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9925176,
+   "vendedor": "Edimar",
+   "categoria": "EUCALIPTO",
+   "valor": 330.0,
+   "ciclo_horas": 140.2,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9836564,
+   "vendedor": "Jaqueline",
+   "categoria": "CEDROS",
+   "valor": 39.99,
+   "ciclo_horas": 218.0,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": true
+  },
+  {
+   "card": 10110023,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 100.8,
+   "ciclo_horas": 1.3,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 9969390,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 418.0,
+   "ciclo_horas": 116.4,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 10108191,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 65.0,
+   "ciclo_horas": 165.6,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9928502,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 995.0,
+   "ciclo_horas": 138.8,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9948428,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 184.0,
+   "ciclo_horas": 120.6,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10108424,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 150.0,
+   "ciclo_horas": 1.1,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 2564396,
+   "vendedor": "Edimar",
+   "categoria": "GRAMA",
+   "valor": 400.0,
+   "ciclo_horas": 460.0,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": true
+  },
+  {
+   "card": 5130634,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 78.9,
+   "ciclo_horas": 386.2,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 9173854,
+   "vendedor": "Edimar",
+   "categoria": "EUCALIPTO",
+   "valor": 1.39,
+   "ciclo_horas": 455.8,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 2117385,
+   "vendedor": "Douglas",
+   "categoria": "FORRAÇÃO",
+   "valor": 25.0,
+   "ciclo_horas": 460.7,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 2204703,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 85.0,
+   "ciclo_horas": 574.3,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 3502303,
+   "vendedor": "Edimar",
+   "categoria": "sem tag de tipo",
+   "valor": 39.9,
+   "ciclo_horas": 557.7,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 7195576,
+   "vendedor": "Carine",
+   "categoria": "FORRAÇÃO",
+   "valor": 19.99,
+   "ciclo_horas": 860.4,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 9152897,
+   "vendedor": "Fernando",
+   "categoria": "sem tag de tipo",
+   "valor": 29.99,
+   "ciclo_horas": 697.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9537203,
+   "vendedor": "Edimar",
+   "categoria": "GRAMA",
+   "valor": 562.75,
+   "ciclo_horas": 168.6,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 10078067,
+   "vendedor": "Carine",
+   "categoria": "sem tag de tipo",
+   "valor": 60.0,
+   "ciclo_horas": 2.0,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 10079869,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 30.0,
+   "ciclo_horas": 0.6,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 9236400,
+   "vendedor": "Edimar",
+   "categoria": "GRAMA",
+   "valor": 17.95,
+   "ciclo_horas": 428.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 9357503,
+   "vendedor": "Douglas",
+   "categoria": "PEDRA",
+   "valor": 308.0,
+   "ciclo_horas": 530.9,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 9583536,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 120.0,
+   "ciclo_horas": 362.8,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 9310646,
+   "vendedor": "Luana",
+   "categoria": "sem tag de tipo",
+   "valor": 68.67,
+   "ciclo_horas": 569.7,
+   "pela_conversa": true,
+   "origem": "sem conversa",
+   "follow_up": false
+  },
+  {
+   "card": 9919562,
+   "vendedor": "Carine",
+   "categoria": "FORRAÇÃO",
+   "valor": 30.0,
+   "ciclo_horas": 620.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9215586,
+   "vendedor": "Carine",
+   "categoria": "FORRAÇÃO",
+   "valor": 20.0,
+   "ciclo_horas": 620.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9583494,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 200.0,
+   "ciclo_horas": 362.7,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 7859781,
+   "vendedor": "Carine",
+   "categoria": "FORRAÇÃO",
+   "valor": 95.0,
+   "ciclo_horas": 18.6,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 6188640,
+   "vendedor": "Jaqueline",
+   "categoria": "FOLHAGENS",
+   "valor": 0.0,
+   "ciclo_horas": 3.6,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10078443,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 130.0,
+   "ciclo_horas": 21.2,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 10077209,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 45.0,
+   "ciclo_horas": 1.1,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10075953,
+   "vendedor": "Jaqueline",
+   "categoria": "PLANTAS ORMAMENTAIS",
+   "valor": 237.0,
+   "ciclo_horas": 2.0,
+   "pela_conversa": true,
+   "origem": "WhatsApp direto",
+   "follow_up": false
+  },
+  {
+   "card": 2553783,
+   "vendedor": "Carine",
+   "categoria": "BUQUES",
+   "valor": 130.0,
+   "ciclo_horas": 20.7,
+   "pela_conversa": true,
+   "origem": "Anúncio",
+   "follow_up": false
+  },
+  {
+   "card": 9914739,
+   "vendedor": "Carine",
+   "categoria": "FLOR DE CORTE",
+   "valor": 55.0,
+   "ciclo_horas": 93.8,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 10033534,
+   "vendedor": "Jaqueline",
+   "categoria": "PLANTAS ORMAMENTAIS",
+   "valor": 283.99,
+   "ciclo_horas": 37.3,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": false
+  },
+  {
+   "card": 10075849,
+   "vendedor": "Jaqueline",
+   "categoria": "FOLHAGENS",
+   "valor": 0.0,
+   "ciclo_horas": 206.5,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  },
+  {
+   "card": 9806211,
+   "vendedor": "Jaqueline",
+   "categoria": "FOLHAGENS",
+   "valor": 98.0,
+   "ciclo_horas": 206.3,
+   "pela_conversa": true,
+   "origem": "conversa anterior ao período",
+   "follow_up": true
+  }
+ ],
+ "definicao": "Ciclo da venda por período (semanal/mensal) — pedido do Fernando em 28/11/2026."
+}

@@ -1,0 +1,138 @@
+{
+ "semana": [
+  "2026-11-28",
+  "2026-12-04"
+ ],
+ "coleta": "04/12/2026 20:11",
+ "A1_lista_resolvida_24h": {
+  "por_dia": [
+   {
+    "dia": "2026-11-30",
+    "lista_ontem": 183,
+    "resolvidos": 77,
+    "a1_pct": 42
+   },
+   {
+    "dia": "2026-12-01",
+    "lista_ontem": 198,
+    "resolvidos": 73,
+    "a1_pct": 37
+   },
+   {
+    "dia": "2026-12-02",
+    "lista_ontem": 222,
+    "resolvidos": 91,
+    "a1_pct": 41
+   },
+   {
+    "dia": "2026-12-03",
+    "lista_ontem": 192,
+    "resolvidos": 68,
+    "a1_pct": 35
+   },
+   {
+    "dia": "2026-12-04",
+    "lista_ontem": 210,
+    "resolvidos": 86,
+    "a1_pct": 41
+   }
+  ],
+  "media_pct": 39
+ },
+ "A2_relatorio_lido_9h": "não medido: o relatório de coordenação ainda não vai para o coordenador",
+ "A3_reuniao_semanal": "não medido: falta o funil 'Rotina da coordenação'",
+ "divisao_excecoes": {
+  "coordenador": 47,
+  "dono": 10,
+  "pct_coordenador": 82,
+  "cards_na_lista": 390
+ },
+ "B1_sem_resposta": {
+  "total_semana": 69
+ },
+ "B2_primeira_resposta": {
+  "mediana_min": 54.2,
+  "p90_min": 236
+ },
+ "resposta_na_conversa": {
+  "mediana_min": 4.7,
+  "p90_min": 86
+ },
+ "B3_encerramentos_fora_da_regra": {
+  "encerramentos": 342,
+  "arrastados": 2,
+  "perda_sem_motivo": 0,
+  "cliente_ultimo_a_falar": 93,
+  "conversas_lidas": 297,
+  "pct_cliente_ultimo": 31
+ },
+ "B6_venda_com_valor": {
+  "vendas": 120,
+  "com_valor": 114
+ },
+ "efeito_followup": {
+  "mensagens_enviadas": 33,
+  "com_conversa_lida": 21,
+  "cliente_respondeu_7d": 8,
+  "pct": 38
+ },
+ "funil_entupido": {
+  "Atendimento Inicial": {
+   "cards": 51,
+   "mediana_dias": 0.4,
+   "parados": 19,
+   "pct": 37,
+   "rs_parado": 0.0,
+   "rs_total": 0.0
+  },
+  "Atendimento de Vendedores": {
+   "cards": 182,
+   "mediana_dias": 1.5,
+   "parados": 74,
+   "pct": 41,
+   "rs_parado": 427.0,
+   "rs_total": 1608.82
+  },
+  "Follow-up 1": {
+   "cards": 25,
+   "mediana_dias": 2.5,
+   "parados": 8,
+   "pct": 32,
+   "rs_parado": 5629.99,
+   "rs_total": 5759.99
+  },
+  "Follow-up 2": {
+   "cards": 34,
+   "mediana_dias": 3.3,
+   "parados": 9,
+   "pct": 26,
+   "rs_parado": 100.0,
+   "rs_total": 866.82
+  }
+ },
+ "higiene": {
+  "cards_novos": 327,
+  "com_tag_tipo": 130,
+  "pct_tag": 40,
+  "contatos_com_2_ou_mais_ativos": 11,
+  "contatos_ativos": 284
+ },
+ "C_resultado": {
+  "vendas": 119,
+  "valor": 23361.26,
+  "perdas": 100,
+  "conversao_pct": 54
+ },
+ "D1_dono_na_operacao": {
+  "com_clientes": {
+   "mensagens": 67,
+   "conversas": 14
+  },
+  "com_equipe_pelo_whatsapp_da_loja": {
+   "mensagens": 3,
+   "conversas": 2
+  },
+  "cards_novos_no_usuario_dele": 18,
+  "encerramentos_no_usuario_dele": 15
+ }
+}

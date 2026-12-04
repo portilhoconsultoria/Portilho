@@ -203,5 +203,55 @@
   "a1_lista_media_pct": 40,
   "excecoes_coordenador_pct": 98,
   "nota": "sábado lido até 12h37; a partir desta semana: gerência nº 1 ao Fernando (sem nomes) e esta versão por vendedor para a coordenação (Douglas)"
+ },
+ "2026-11-28": {
+  "n": 7,
+  "periodo": "sábado a sexta",
+  "atendimentos_novos": 329,
+  "encerramentos": 342,
+  "por_acoes": 340,
+  "incognita": 94,
+  "vendas_ok": 117,
+  "valor_vendas": 23361.26,
+  "valor_vendas_dono": 389.99,
+  "perdas": 100,
+  "perdas_com_motivo": 100,
+  "tpr_mediana_min": 54.2,
+  "tpr_p90_min": 236,
+  "tpr_sem_resposta": 69,
+  "tr_mediana_min": 4.7,
+  "agendamentos_criados": 34,
+  "agendamentos_enviados": 33,
+  "fu2_com_agenda_sexta": [
+   15,
+   34
+  ],
+  "fu1_com_agenda_sexta": [
+   3,
+   25
+  ],
+  "notas": 124,
+  "tags_iniciados": 327,
+  "tags_com_tipo": 130,
+  "carteira_ativa_fim": 288,
+  "entrada_rodizio": {
+   "Jaqueline": 101,
+   "Carine": 100,
+   "Edimar": 74,
+   "Douglas": 34,
+   "Fernando": 18,
+   "Luana": 1
+  },
+  "coorte_vendas": 56,
+  "coorte_aberto": 181,
+  "a1_lista_media_pct": 39,
+  "excecoes_coordenador_pct": 82,
+  "ciclo": {
+   "vendas": 120,
+   "mediana_h": 83.9,
+   "follow_up_vendas": 43,
+   "follow_up_valor": 11145.87
+  },
+  "nota": "primeira semana no calendário sábado–sexta; TPR semanal = soma dos dias úteis (semana.py corrigido em 03/12) e inclui respostas após a leitura do dia; 04/12 fila entregou 24 clientes novos ao Douglas; 30/11 limpeza do Atendimento Inicial alonga o ciclo"
  }
 }
