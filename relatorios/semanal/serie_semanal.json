@@ -253,5 +253,60 @@
    "follow_up_valor": 11145.87
   },
   "nota": "primeira semana no calendário sábado–sexta; TPR semanal = soma dos dias úteis (semana.py corrigido em 03/12) e inclui respostas após a leitura do dia; 04/12 fila entregou 24 clientes novos ao Douglas; 30/11 limpeza do Atendimento Inicial alonga o ciclo"
+ },
+ "2026-12-05": {
+  "n": 8,
+  "periodo": "sábado a sexta",
+  "atendimentos_novos": 311,
+  "encerramentos": 364,
+  "por_acoes": 360,
+  "incognita": 57,
+  "vendas_ok": 73,
+  "vendas_cards": 75,
+  "valor_vendas": 17189.28,
+  "valor_vendas_dono": 0,
+  "vendas_repetidas_min": 9,
+  "valor_repetido_min": 1578.4,
+  "perdas": 148,
+  "perdas_com_motivo": 146,
+  "tpr_mediana_min": 39.9,
+  "tpr_p90_min": 190,
+  "tpr_sem_resposta": 40,
+  "tr_mediana_min": 4.6,
+  "agendamentos_criados": 25,
+  "agendamentos_enviados": 22,
+  "fu2_com_agenda_sexta": [
+   15,
+   36
+  ],
+  "fu1_com_agenda_sexta": [
+   9,
+   27
+  ],
+  "notas": 80,
+  "tags_iniciados": 310,
+  "tags_com_tipo": 93,
+  "carteira_ativa_fim": 267,
+  "entrada_rodizio": {
+   "Douglas": 87,
+   "Carine": 85,
+   "Jaqueline": 72,
+   "Edimar": 40,
+   "Fernando": 18,
+   "Luana": 9
+  },
+  "coorte_vendas": 41,
+  "coorte_aberto": 135,
+  "a1_lista_media_pct": 40,
+  "excecoes_coordenador_pct": 83,
+  "contatos_2_cards": 23,
+  "ciclo": {
+   "vendas": 78,
+   "valor": 17611.28,
+   "mediana_h": 40.2,
+   "follow_up_vendas": 28,
+   "follow_up_valor": 9781.06
+  },
+  "nota": "card 9334533 (buquê de 1 rosa de 05/11) refechado em 10/12 com R$ 7.500,00 fora do ciclo; 83 clientes novos no sábado 05/12; fila entregou 28% ao Douglas; Jaqueline sem mensagens em 10 e 11/12; vendas e perdas repetidas de cliente que volta"
  }
 }
