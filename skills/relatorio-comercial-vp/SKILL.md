@@ -343,3 +343,7 @@ Conferir também que os **quatro estados** aparecem em Ações (venda ganha, ven
 ## 4-1000. DECISÕES DE 02/12/2026 (Jhonatan)
 - **Dados de cliente no repositório: LIBERADO.** Relatórios, dados_edicao, pendências e coletas com nome, telefone e trecho de conversa de cliente vão para o repositório privado `portilhoconsultoria/portilho`, com commit e push normais. A autorização é do Jhonatan, que assume o risco.
 - **Todo PDF gerado vai também para o Jhonatan na conversa**, como anexo para download: `SendUserFile` com `display: "attach"`. Ele não consegue abrir os arquivos .md pelo app. Vale para o diário, as pendências, o semanal, o mensal e as análises avulsas. O PDF também fica salvo no repositório, ao lado do .md.
+
+## DOCUMENTO MESTRE DO PROCESSO COMERCIAL (15/12/2026)
+
+`comunicacoes/2026-11-18_Mapa_Processo_Comercial_VP.md` é o **documento mestre do processo comercial** da Verdes (Jhonatan, 15/12). Toda configuração do CRM, automação, fluxo do Glívan ou pergunta ao Fernando é conferida contra ele antes: o que ele já responde não vira pergunta. Pontos que ele fixa: venda ganha só com comprovante; vendedor encerra a conversa; Venda ganha envia a conversa ao Financeiro (Maria); destino de quem não responde (Incógnita × Follow-up × Venda Perdida); rotina de 1 minuto no follow-up; IA salva nome e sugere tag; card chega ao vendedor já em Atendimento de Vendedores. Confirmação do Fernando sobre a configuração: `comunicacoes/2026-12-15_Briefing_CRM_Confirmacao_Fernando.md`.
