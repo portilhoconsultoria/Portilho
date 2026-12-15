@@ -1,0 +1,56 @@
+# Briefing do CRM e da IA — para confirmar
+### Floricultura Verdes Plantas · 15/12/2026
+
+Fernando, este é o resumo do que combinamos para a nova configuração do CRM e do agente de IA. É a base do trabalho do Glívan. Marque **Confirmo** ou escreva o ajuste na frente de cada item. Os itens da seção B ainda dependem da sua decisão.
+
+## A. FUNIL E PROCESSO
+
+| Definição | Confirmo / Ajuste |
+|---|---|
+| **1.** **Uma coluna de entrada só.** "Atendimento Inicial WhatsApp" e "Atendimento Inicial META" viram uma coluna; a origem do cliente fica marcada por tag | ( ) Confirmo · Ajuste: |
+| **2.** **Cliente que volta gera negociação nova**, sem duplicar card e sem mexer na venda anterior | ( ) Confirmo · Ajuste: |
+| **3.** **Quem volta só para tirar dúvida sobre um pedido já vendido vai para Não Comercial, sem valor.** Venda Efetivada só com compra nova | ( ) Confirmo · Ajuste: |
+| **4.** **Encerrar só pelo botão Ações**, com valor e motivo. O sistema bloqueia o arrasto para as colunas de encerramento | ( ) Confirmo · Ajuste: |
+| **5.** **Tag de tipo obrigatória** para o card sair do Atendimento Inicial. As tags passam a ser as categorias do SIGECLOUD | ( ) Confirmo · Ajuste: |
+| **6.** **Follow-up 1 e 2 com mensagem agendada obrigatória.** Se o cliente responder antes, a mensagem agendada é cancelada | ( ) Confirmo · Ajuste: |
+| **7.** **Venda ganha só com o comprovante do cliente.** A conversa vai automaticamente para o Financeiro (Maria) | ( ) Confirmo · Ajuste: |
+| **8.** **Mensagens prontas** para o vendedor: chave Pix, "faça o pagamento e me mande o comprovante", PDF do pedido e link do cartão | ( ) Confirmo · Ajuste: |
+| **9.** **Raspinha:** quem responde vira negociação nova no Follow-up 1, com a tag RASPINHA, sem receber de novo a mensagem de perda | ( ) Confirmo · Ajuste: |
+| **10.** **Avisos de pedido da Maria** abrem e encerram em Não Comercial, sem gerar negociação | ( ) Confirmo · Ajuste: |
+
+## B. DISTRIBUIÇÃO DOS CLIENTES
+
+| Para decidir | Sua resposta |
+|---|---|
+| **11.** **Divisão por produto:** grama e eucalipto → Edimar; buquês e flores → Carine; demais → Jaqueline. O anúncio de grama vai direto ao Edimar e o de buquê à Carine. **Quem não tem produto identificado segue o rodízio Jaqueline 40% · Carine 40% · Edimar 20%** | ( ) Confirmo · Ajuste: |
+| **12.** **O Douglas sai da distribuição.** Hoje, a conversa que nenhum vendedor pega em segundos vai para ele. Proposta: volta para o rodízio dos três | ( ) Confirmo · Ajuste: |
+| **13.** **Almoço:** das 11h30 às 13h, Carine e Jaqueline fora; das 13h às 14h30, Edimar fora. É a regra que está no sistema hoje | ( ) Confirmo · Ajuste: |
+| **14.** **Fora do expediente** (depois das 18h, sábado à tarde e domingo): quem atende é a IA, que qualifica e deixa para o vendedor no dia seguinte | ( ) Confirmo · Ajuste: |
+
+## C. AGENTE DE IA
+
+| Definição | Confirmo / Ajuste |
+|---|---|
+| **15.** **A IA faz o pré-atendimento:** acolhe, salva o nome do cliente, identifica o produto, sugere a tag, coleta as informações do orçamento (produto, quantidade, cidade, data, retirada ou entrega) e passa ao vendedor | ( ) Confirmo · Ajuste: |
+| **16.** **A IA não fecha venda e não passa preço**, exceto "grama a partir de R$ X", lido do SIGECLOUD no dia. Sobre estoque, responde "vou verificar com o vendedor" | ( ) Confirmo · Ajuste: |
+| **17.** **Chama uma pessoa quando:** o cliente pede, há urgência, atacado ou volume grande de grama, frutíferas para plantio comercial (vai para você) | ( ) Confirmo · Ajuste: |
+
+## D. INTEGRAÇÃO COM O SIGECLOUD
+
+| Definição | Confirmo / Ajuste |
+|---|---|
+| **18.** **Venda feita no balcão fecha a negociação aberta no CRM** como venda ganha, pelo telefone do cliente | ( ) Confirmo · Ajuste: |
+| **19.** **Avaliação do Google** enviada uma vez só, 3 dias depois do faturamento no SIGECLOUD (substitui o envio atual pela coluna) | ( ) Confirmo · Ajuste: |
+| **20.** **Relatório de pedidos e orçamentos parados** no SIGECLOUD | ( ) Confirmo · Ajuste: |
+
+## E. REGRAS DE TRABALHO
+
+| Definição | Confirmo / Ajuste |
+|---|---|
+| **21.** **Nada é configurado no CRM sem o seu "aprovado" no grupo** "CRM - Verdes Plantas", e toda mudança feita é registrada lá com a data | ( ) Confirmo · Ajuste: |
+| **22.** **Responsável pelos canais** (Instagram, Facebook, perfil do Google): senhas, conexão e administração | Nome: |
+| **23.** **Segurança:** gerar uma chave nova da API do CRM e apagar as antigas, criadas pelo configurador anterior | ( ) Confirmo · Ajuste: |
+
+---
+
+Respondendo este documento, o Glívan começa a migração pelos itens confirmados.
