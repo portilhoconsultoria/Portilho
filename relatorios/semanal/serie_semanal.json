@@ -308,5 +308,61 @@
    "follow_up_valor": 9781.06
   },
   "nota": "card 9334533 (buquê de 1 rosa de 05/11) refechado em 10/12 com R$ 7.500,00 fora do ciclo; 83 clientes novos no sábado 05/12; fila entregou 28% ao Douglas; Jaqueline sem mensagens em 10 e 11/12; vendas e perdas repetidas de cliente que volta"
+ },
+ "2026-12-12": {
+  "n": 9,
+  "periodo": "sábado a sexta",
+  "atendimentos_novos": 341,
+  "encerramentos": 271,
+  "por_acoes": 266,
+  "incognita": 49,
+  "vendas_ok": 105,
+  "vendas_cards": 106,
+  "valor_vendas": 22797.06,
+  "valor_vendas_sem_erro": 16297.06,
+  "valor_vendas_dono": 850.0,
+  "vendas_repetidas_min": 9,
+  "valor_repetido_min": 719.0,
+  "perdas": 97,
+  "perdas_com_motivo": 97,
+  "tpr_mediana_min": 33.7,
+  "tpr_p90_min": 177,
+  "tpr_sem_resposta": 60,
+  "tr_mediana_min": 4.8,
+  "agendamentos_criados": 29,
+  "agendamentos_enviados": 27,
+  "fu2_com_agenda_sexta": [
+   16,
+   42
+  ],
+  "fu1_com_agenda_sexta": [
+   4,
+   49
+  ],
+  "notas": 29,
+  "tags_iniciados": 339,
+  "tags_com_tipo": 107,
+  "carteira_ativa_fim": 397,
+  "entrada_rodizio": {
+   "Douglas": 115,
+   "Carine": 99,
+   "Jaqueline": 71,
+   "Edimar": 46,
+   "Fernando": 7,
+   "Luana": 3
+  },
+  "coorte_vendas": 54,
+  "coorte_aberto": 219,
+  "a1_lista_media_pct": 28,
+  "excecoes_coordenador_pct": 98,
+  "contatos_2_cards": 17,
+  "ciclo": {
+   "vendas": 105,
+   "valor": 18913.31,
+   "mediana_h": 86.4,
+   "follow_up_vendas": 36,
+   "follow_up_valor": 10390.49
+  },
+  "nota": "card 4329086 (forração R$ 6.500,00 em 15/12, provável erro de digitação, buquê de R$ 65) fora do valor e do ciclo; feirão na loja; fila entregou 34% ao Douglas, 33 dos 60 sem resposta dele; Douglas passou a triar e repassar em 18/12; exceções 98% infladas pelo atendimento do Douglas em cards repassados"
  }
 }
