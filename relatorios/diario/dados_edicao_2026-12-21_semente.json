@@ -1,0 +1,1732 @@
+{
+ "dia": "2026-12-21",
+ "pedidos_amanha": [
+  {
+   "texto": "Jaqueline sem mensagens a clientes e sem cliente novo em 21/12; carteira de 72 para 38",
+   "telefones": []
+  },
+  {
+   "texto": "Disseram que vinham/produto separado e foram para Venda Perdida (Carine): Rosângela D. Marchi, Rosângela, Adriane, Luciana",
+   "telefones": [
+    "5542998345941",
+    "5542999016824",
+    "5542998113973",
+    "5542998144477"
+   ]
+  },
+  {
+   "texto": "Não são perdas: Janete (alguém buscou na loja) e cliente com entrega a confirmar",
+   "telefones": [
+    "5542998503382",
+    "5542998742503"
+   ]
+  },
+  {
+   "texto": "Cards repetidos: Claudinei Spcht (3º card), Mari Rodrigues, Gop Compras, Daniele Rodrigues, Karol Filus",
+   "telefones": [
+    "5542998095842",
+    "5542988690076",
+    "5542991329457",
+    "5542984426020",
+    "5542999981309"
+   ]
+  },
+  {
+   "texto": "8 fluxos ativos editados em 21/12 à tarde, sem registro no grupo; conferir efeito na distribuição",
+   "telefones": []
+  }
+ ],
+ "s1_movimento": {
+  "total": 190,
+  "por_destino": [
+   [
+    "Venda Perdida",
+    49
+   ],
+   [
+    "Atendimento de Vendedores",
+    42
+   ],
+   [
+    "Venda Efetivada",
+    30
+   ],
+   [
+    "Incógnita",
+    30
+   ],
+   [
+    "Atendimento Inicial",
+    17
+   ],
+   [
+    "Não Comercial",
+    14
+   ],
+   [
+    "Follow-up 2",
+    5
+   ],
+   [
+    "Follow-up 1",
+    3
+   ]
+  ],
+  "anterior_total": 180
+ },
+ "s2_encerramentos": {
+  "encerramentos": 123,
+  "por_acoes": 123,
+  "arrastados": 0,
+  "vendas": 30,
+  "vendas_problema": [],
+  "perdas": 49,
+  "perdas_sem_motivo": [],
+  "incognita_com_sinal": [],
+  "acumulado": {
+   "perdida_sem_motivo": 1030,
+   "efetivada_sem_valor": 406,
+   "ganho_status_won_fora_da_efetivada": 86
+  },
+  "serie_acumulado": {
+   "18/10": {
+    "perdida_sem_motivo": 1093,
+    "efetivada_sem_valor": 448
+   },
+   "20/10": {
+    "perdida_sem_motivo": 1093,
+    "efetivada_sem_valor": 448
+   },
+   "21/10": {
+    "perdida_sem_motivo": 1095,
+    "efetivada_sem_valor": 445,
+    "ganho_status_won_fora_da_efetivada": 124
+   },
+   "22/10": {
+    "perdida_sem_motivo": 1090,
+    "efetivada_sem_valor": 444,
+    "ganho_status_won_fora_da_efetivada": 128
+   },
+   "23/10": {
+    "perdida_sem_motivo": 1086,
+    "efetivada_sem_valor": 443,
+    "ganho_status_won_fora_da_efetivada": 128
+   },
+   "26/10": {
+    "perdida_sem_motivo": 1083,
+    "efetivada_sem_valor": 443,
+    "ganho_status_won_fora_da_efetivada": 130
+   },
+   "27/10": {
+    "perdida_sem_motivo": 1084,
+    "efetivada_sem_valor": 440,
+    "ganho_status_won_fora_da_efetivada": 131
+   },
+   "28/10": {
+    "perdida_sem_motivo": 1085,
+    "efetivada_sem_valor": 438,
+    "ganho_status_won_fora_da_efetivada": 130
+   },
+   "29/10": {
+    "perdida_sem_motivo": 1082,
+    "efetivada_sem_valor": 436,
+    "ganho_status_won_fora_da_efetivada": 136
+   },
+   "30/10": {
+    "perdida_sem_motivo": 1081,
+    "efetivada_sem_valor": 435,
+    "ganho_status_won_fora_da_efetivada": 134
+   },
+   "02/11": {
+    "perdida_sem_motivo": 1078,
+    "efetivada_sem_valor": 434,
+    "ganho_status_won_fora_da_efetivada": 128
+   },
+   "03/11": {
+    "perdida_sem_motivo": 1076,
+    "efetivada_sem_valor": 432,
+    "ganho_status_won_fora_da_efetivada": 128
+   },
+   "04/11": {
+    "perdida_sem_motivo": 1074,
+    "efetivada_sem_valor": 431,
+    "ganho_status_won_fora_da_efetivada": 128
+   },
+   "05/11": {
+    "perdida_sem_motivo": 1074,
+    "efetivada_sem_valor": 429,
+    "ganho_status_won_fora_da_efetivada": 129
+   },
+   "06/11": {
+    "perdida_sem_motivo": 1071,
+    "efetivada_sem_valor": 427,
+    "ganho_status_won_fora_da_efetivada": 129
+   },
+   "09/11": {
+    "perdida_sem_motivo": 1069,
+    "efetivada_sem_valor": 426,
+    "ganho_status_won_fora_da_efetivada": 133
+   },
+   "10/11": {
+    "perdida_sem_motivo": 1065,
+    "efetivada_sem_valor": 422,
+    "ganho_status_won_fora_da_efetivada": 123
+   },
+   "11/11": {
+    "perdida_sem_motivo": 1062,
+    "efetivada_sem_valor": 421,
+    "ganho_status_won_fora_da_efetivada": 115
+   },
+   "12/11": {
+    "perdida_sem_motivo": 1061,
+    "efetivada_sem_valor": 418,
+    "ganho_status_won_fora_da_efetivada": 111
+   },
+   "13/11": {
+    "perdida_sem_motivo": 1059,
+    "efetivada_sem_valor": 416,
+    "ganho_status_won_fora_da_efetivada": 111
+   },
+   "16/11": {
+    "perdida_sem_motivo": 1059,
+    "efetivada_sem_valor": 415,
+    "ganho_status_won_fora_da_efetivada": 100
+   },
+   "17/11": {
+    "perdida_sem_motivo": 1056,
+    "efetivada_sem_valor": 415,
+    "ganho_status_won_fora_da_efetivada": 95
+   },
+   "18/11": {
+    "perdida_sem_motivo": 1053,
+    "efetivada_sem_valor": 414,
+    "ganho_status_won_fora_da_efetivada": 95
+   },
+   "19/11": {
+    "perdida_sem_motivo": 1052,
+    "efetivada_sem_valor": 414,
+    "ganho_status_won_fora_da_efetivada": 95
+   },
+   "23/11": {
+    "perdida_sem_motivo": 1049,
+    "efetivada_sem_valor": 411,
+    "ganho_status_won_fora_da_efetivada": 92
+   },
+   "24/11": {
+    "perdida_sem_motivo": 1049,
+    "efetivada_sem_valor": 411,
+    "ganho_status_won_fora_da_efetivada": 92
+   },
+   "25/11": {
+    "perdida_sem_motivo": 1049,
+    "efetivada_sem_valor": 411,
+    "ganho_status_won_fora_da_efetivada": 91
+   },
+   "26/11": {
+    "perdida_sem_motivo": 1049,
+    "efetivada_sem_valor": 413,
+    "ganho_status_won_fora_da_efetivada": 91
+   },
+   "27/11": {
+    "perdida_sem_motivo": 1047,
+    "efetivada_sem_valor": 412,
+    "ganho_status_won_fora_da_efetivada": 90
+   },
+   "30/11": {
+    "perdida_sem_motivo": 1046,
+    "efetivada_sem_valor": 413,
+    "ganho_status_won_fora_da_efetivada": 89
+   },
+   "01/12": {
+    "perdida_sem_motivo": 1045,
+    "efetivada_sem_valor": 413,
+    "ganho_status_won_fora_da_efetivada": 89
+   },
+   "02/12": {
+    "perdida_sem_motivo": 1043,
+    "efetivada_sem_valor": 411,
+    "ganho_status_won_fora_da_efetivada": 89
+   },
+   "03/12": {
+    "perdida_sem_motivo": 1042,
+    "efetivada_sem_valor": 410,
+    "ganho_status_won_fora_da_efetivada": 90
+   },
+   "04/12": {
+    "perdida_sem_motivo": 1041,
+    "efetivada_sem_valor": 409,
+    "ganho_status_won_fora_da_efetivada": 89
+   },
+   "07/12": {
+    "perdida_sem_motivo": 1042,
+    "efetivada_sem_valor": 411,
+    "ganho_status_won_fora_da_efetivada": 88
+   },
+   "08/12": {
+    "perdida_sem_motivo": 1043,
+    "efetivada_sem_valor": 410,
+    "ganho_status_won_fora_da_efetivada": 87
+   },
+   "09/12": {
+    "perdida_sem_motivo": 1040,
+    "efetivada_sem_valor": 409,
+    "ganho_status_won_fora_da_efetivada": 87
+   },
+   "10/12": {
+    "perdida_sem_motivo": 1040,
+    "efetivada_sem_valor": 409,
+    "ganho_status_won_fora_da_efetivada": 87
+   },
+   "11/12": {
+    "perdida_sem_motivo": 1040,
+    "efetivada_sem_valor": 408,
+    "ganho_status_won_fora_da_efetivada": 87
+   },
+   "14/12": {
+    "perdida_sem_motivo": 1037,
+    "efetivada_sem_valor": 407,
+    "ganho_status_won_fora_da_efetivada": 87
+   },
+   "15/12": {
+    "perdida_sem_motivo": 1037,
+    "efetivada_sem_valor": 406,
+    "ganho_status_won_fora_da_efetivada": 85
+   },
+   "16/12": {
+    "perdida_sem_motivo": 1034,
+    "efetivada_sem_valor": 406,
+    "ganho_status_won_fora_da_efetivada": 86
+   },
+   "17/12": {
+    "perdida_sem_motivo": 1032,
+    "efetivada_sem_valor": 406,
+    "ganho_status_won_fora_da_efetivada": 86
+   },
+   "18/12": {
+    "perdida_sem_motivo": 1032,
+    "efetivada_sem_valor": 406,
+    "ganho_status_won_fora_da_efetivada": 88
+   },
+   "21/12": {
+    "perdida_sem_motivo": 1030,
+    "efetivada_sem_valor": 406,
+    "ganho_status_won_fora_da_efetivada": 86
+   }
+  }
+ },
+ "s3_followup": {
+  "cards_fu": 59,
+  "com_agendamento": 18,
+  "sem": 41,
+  "pendentes_base": 23,
+  "historico_base": 382,
+  "serie": {
+   "20/10": {
+    "fu": 71,
+    "com_agendamento": 2
+   },
+   "21/10": {
+    "fu": 80,
+    "com_agendamento": 6
+   },
+   "22/10": {
+    "fu": 81,
+    "com_agendamento": 4
+   },
+   "23/10": {
+    "fu": 87,
+    "com_agendamento": 6
+   },
+   "26/10": {
+    "fu": 106,
+    "com_agendamento": 10
+   },
+   "27/10": {
+    "fu": 109,
+    "com_agendamento": 12
+   },
+   "28/10": {
+    "fu": 125,
+    "com_agendamento": 10
+   },
+   "29/10": {
+    "fu": 128,
+    "com_agendamento": 15
+   },
+   "30/10": {
+    "fu": 155,
+    "com_agendamento": 14
+   },
+   "02/11": {
+    "fu": 150,
+    "com_agendamento": 25
+   },
+   "03/11": {
+    "fu": 132,
+    "com_agendamento": 14
+   },
+   "04/11": {
+    "fu": 77,
+    "com_agendamento": 12
+   },
+   "05/11": {
+    "fu": 73,
+    "com_agendamento": 9
+   },
+   "06/11": {
+    "fu": 70,
+    "com_agendamento": 7
+   },
+   "09/11": {
+    "fu": 72,
+    "com_agendamento": 4
+   },
+   "10/11": {
+    "fu": 83,
+    "com_agendamento": 4
+   },
+   "11/11": {
+    "fu": 70,
+    "com_agendamento": 11
+   },
+   "12/11": {
+    "fu": 54,
+    "com_agendamento": 19
+   },
+   "13/11": {
+    "fu": 44,
+    "com_agendamento": 22
+   },
+   "16/11": {
+    "fu": 45,
+    "com_agendamento": 20
+   },
+   "17/11": {
+    "fu": 51,
+    "com_agendamento": 16
+   },
+   "18/11": {
+    "fu": 42,
+    "com_agendamento": 14
+   },
+   "19/11": {
+    "fu": 42,
+    "com_agendamento": 10
+   },
+   "23/11": {
+    "fu": 56,
+    "com_agendamento": 11
+   },
+   "24/11": {
+    "fu": 40,
+    "com_agendamento": 13
+   },
+   "25/11": {
+    "fu": 39,
+    "com_agendamento": 15
+   },
+   "26/11": {
+    "fu": 48,
+    "com_agendamento": 22
+   },
+   "27/11": {
+    "fu": 41,
+    "com_agendamento": 17
+   },
+   "30/11": {
+    "fu": 50,
+    "com_agendamento": 14
+   },
+   "01/12": {
+    "fu": 55,
+    "com_agendamento": 18
+   },
+   "02/12": {
+    "fu": 63,
+    "com_agendamento": 19
+   },
+   "03/12": {
+    "fu": 54,
+    "com_agendamento": 21
+   },
+   "04/12": {
+    "fu": 59,
+    "com_agendamento": 18
+   },
+   "07/12": {
+    "fu": 56,
+    "com_agendamento": 21
+   },
+   "08/12": {
+    "fu": 67,
+    "com_agendamento": 25
+   },
+   "09/12": {
+    "fu": 89,
+    "com_agendamento": 25
+   },
+   "10/12": {
+    "fu": 77,
+    "com_agendamento": 24
+   },
+   "11/12": {
+    "fu": 63,
+    "com_agendamento": 24
+   },
+   "14/12": {
+    "fu": 65,
+    "com_agendamento": 22
+   },
+   "15/12": {
+    "fu": 72,
+    "com_agendamento": 14
+   },
+   "16/12": {
+    "fu": 95,
+    "com_agendamento": 21
+   },
+   "17/12": {
+    "fu": 81,
+    "com_agendamento": 19
+   },
+   "18/12": {
+    "fu": 91,
+    "com_agendamento": 20
+   },
+   "21/12": {
+    "fu": 59,
+    "com_agendamento": 18
+   }
+  },
+  "fu2": {
+   "cards": 42,
+   "com_agendamento": 14,
+   "com_nota": 3,
+   "por_vendedor": {
+    "Carine": {
+     "cards": 3,
+     "com_agendamento": 1
+    },
+    "Edimar": {
+     "cards": 9,
+     "com_agendamento": 6
+    },
+    "Jaqueline": {
+     "cards": 29,
+     "com_agendamento": 7
+    },
+    "Fernando": {
+     "cards": 1,
+     "com_agendamento": 0
+    }
+   }
+  },
+  "fu1": {
+   "cards": 17,
+   "com_agendamento": 4,
+   "com_nota": 0,
+   "por_vendedor": {
+    "Carine": {
+     "cards": 8,
+     "com_agendamento": 1
+    },
+    "Edimar": {
+     "cards": 1,
+     "com_agendamento": 0
+    },
+    "Jaqueline": {
+     "cards": 6,
+     "com_agendamento": 3
+    },
+    "Douglas": {
+     "cards": 1,
+     "com_agendamento": 0
+    },
+    "Fernando": {
+     "cards": 1,
+     "com_agendamento": 0
+    }
+   }
+  },
+  "serie_separada": {
+   "10/11": {
+    "fu2": {
+     "cards": 38,
+     "com_agendamento": 4
+    },
+    "fu1": {
+     "cards": 45,
+     "com_agendamento": 0
+    }
+   },
+   "11/11": {
+    "fu2": {
+     "cards": 38,
+     "com_agendamento": 11
+    },
+    "fu1": {
+     "cards": 32,
+     "com_agendamento": 0
+    }
+   },
+   "12/11": {
+    "fu2": {
+     "cards": 35,
+     "com_agendamento": 15
+    },
+    "fu1": {
+     "cards": 19,
+     "com_agendamento": 4
+    }
+   },
+   "13/11": {
+    "fu2": {
+     "cards": 34,
+     "com_agendamento": 19
+    },
+    "fu1": {
+     "cards": 10,
+     "com_agendamento": 3
+    }
+   },
+   "16/11": {
+    "fu2": {
+     "cards": 30,
+     "com_agendamento": 18
+    },
+    "fu1": {
+     "cards": 15,
+     "com_agendamento": 2
+    }
+   },
+   "17/11": {
+    "fu2": {
+     "cards": 24,
+     "com_agendamento": 16
+    },
+    "fu1": {
+     "cards": 27,
+     "com_agendamento": 0
+    }
+   },
+   "18/11": {
+    "fu2": {
+     "cards": 20,
+     "com_agendamento": 10
+    },
+    "fu1": {
+     "cards": 22,
+     "com_agendamento": 4
+    }
+   },
+   "19/11": {
+    "fu2": {
+     "cards": 21,
+     "com_agendamento": 7
+    },
+    "fu1": {
+     "cards": 21,
+     "com_agendamento": 3
+    }
+   },
+   "23/11": {
+    "fu2": {
+     "cards": 22,
+     "com_agendamento": 10
+    },
+    "fu1": {
+     "cards": 34,
+     "com_agendamento": 1
+    }
+   },
+   "24/11": {
+    "fu2": {
+     "cards": 15,
+     "com_agendamento": 10
+    },
+    "fu1": {
+     "cards": 25,
+     "com_agendamento": 3
+    }
+   },
+   "25/11": {
+    "fu2": {
+     "cards": 19,
+     "com_agendamento": 10
+    },
+    "fu1": {
+     "cards": 20,
+     "com_agendamento": 5
+    }
+   },
+   "26/11": {
+    "fu2": {
+     "cards": 19,
+     "com_agendamento": 11
+    },
+    "fu1": {
+     "cards": 29,
+     "com_agendamento": 11
+    }
+   },
+   "27/11": {
+    "fu2": {
+     "cards": 17,
+     "com_agendamento": 8
+    },
+    "fu1": {
+     "cards": 24,
+     "com_agendamento": 9
+    }
+   },
+   "30/11": {
+    "fu2": {
+     "cards": 13,
+     "com_agendamento": 7
+    },
+    "fu1": {
+     "cards": 37,
+     "com_agendamento": 7
+    }
+   },
+   "01/12": {
+    "fu2": {
+     "cards": 27,
+     "com_agendamento": 13
+    },
+    "fu1": {
+     "cards": 28,
+     "com_agendamento": 5
+    }
+   },
+   "02/12": {
+    "fu2": {
+     "cards": 27,
+     "com_agendamento": 13
+    },
+    "fu1": {
+     "cards": 36,
+     "com_agendamento": 6
+    }
+   },
+   "03/12": {
+    "fu2": {
+     "cards": 28,
+     "com_agendamento": 15
+    },
+    "fu1": {
+     "cards": 26,
+     "com_agendamento": 6
+    }
+   },
+   "04/12": {
+    "fu2": {
+     "cards": 34,
+     "com_agendamento": 15
+    },
+    "fu1": {
+     "cards": 25,
+     "com_agendamento": 3
+    }
+   },
+   "07/12": {
+    "fu2": {
+     "cards": 40,
+     "com_agendamento": 17
+    },
+    "fu1": {
+     "cards": 16,
+     "com_agendamento": 4
+    }
+   },
+   "08/12": {
+    "fu2": {
+     "cards": 29,
+     "com_agendamento": 20
+    },
+    "fu1": {
+     "cards": 38,
+     "com_agendamento": 5
+    }
+   },
+   "09/12": {
+    "fu2": {
+     "cards": 37,
+     "com_agendamento": 16
+    },
+    "fu1": {
+     "cards": 52,
+     "com_agendamento": 9
+    }
+   },
+   "10/12": {
+    "fu2": {
+     "cards": 37,
+     "com_agendamento": 15
+    },
+    "fu1": {
+     "cards": 40,
+     "com_agendamento": 9
+    }
+   },
+   "11/12": {
+    "fu2": {
+     "cards": 36,
+     "com_agendamento": 15
+    },
+    "fu1": {
+     "cards": 27,
+     "com_agendamento": 9
+    }
+   },
+   "14/12": {
+    "fu2": {
+     "cards": 37,
+     "com_agendamento": 15
+    },
+    "fu1": {
+     "cards": 28,
+     "com_agendamento": 7
+    }
+   },
+   "15/12": {
+    "fu2": {
+     "cards": 35,
+     "com_agendamento": 8
+    },
+    "fu1": {
+     "cards": 37,
+     "com_agendamento": 6
+    }
+   },
+   "16/12": {
+    "fu2": {
+     "cards": 49,
+     "com_agendamento": 17
+    },
+    "fu1": {
+     "cards": 46,
+     "com_agendamento": 4
+    }
+   },
+   "17/12": {
+    "fu2": {
+     "cards": 38,
+     "com_agendamento": 16
+    },
+    "fu1": {
+     "cards": 43,
+     "com_agendamento": 3
+    }
+   },
+   "18/12": {
+    "fu2": {
+     "cards": 42,
+     "com_agendamento": 16
+    },
+    "fu1": {
+     "cards": 49,
+     "com_agendamento": 4
+    }
+   },
+   "21/12": {
+    "fu2": {
+     "cards": 42,
+     "com_agendamento": 14
+    },
+    "fu1": {
+     "cards": 17,
+     "com_agendamento": 4
+    }
+   }
+  },
+  "nota_serie": "FU1+FU2 somados até 09/11 (referência); separados desde 10/11; meta (FU1 e FU2 com 100% de mensagem agendada) vale a partir do treinamento"
+ },
+ "s5_coluna": {
+  "por_coluna": [
+   [
+    "Atendimento Inicial",
+    31
+   ],
+   [
+    "Atendimento Inicial (Meta)",
+    11
+   ],
+   [
+    "Atendimento de Vendedores",
+    213
+   ],
+   [
+    "Follow-up 1",
+    17
+   ],
+   [
+    "Follow-up 2",
+    42
+   ]
+  ],
+  "atendimento": 255,
+  "dormiram": 196
+ },
+ "s7_tags": {
+  "iniciados": 53,
+  "com_tag_tipo": 16,
+  "por_vendedor": {
+   "Edimar": {
+    "iniciados": 12,
+    "com_tag_tipo": 0,
+    "tags": []
+   },
+   "Carine": {
+    "iniciados": 29,
+    "com_tag_tipo": 13,
+    "tags": [
+     [
+      "PLANTAS ORNAMENTAIS",
+      5
+     ],
+     [
+      "BUQUES",
+      4
+     ],
+     [
+      "ALEATORIO",
+      2
+     ],
+     [
+      "TERRA / SUBSTRATO",
+      1
+     ],
+     [
+      "PALMEIRA",
+      1
+     ],
+     [
+      "FLOR DE PRESENTE",
+      1
+     ],
+     [
+      "FORRAÇÃO",
+      1
+     ]
+    ]
+   },
+   "Douglas": {
+    "iniciados": 10,
+    "com_tag_tipo": 3,
+    "tags": [
+     [
+      "FORRAÇÃO",
+      1
+     ],
+     [
+      "FRUTÍFERAS",
+      1
+     ],
+     [
+      "CEDROS",
+      1
+     ],
+     [
+      "ORÇAMENTO DE JARDIM",
+      1
+     ],
+     [
+      "ALEATORIO",
+      1
+     ]
+    ]
+   },
+   "Luana": {
+    "iniciados": 2,
+    "com_tag_tipo": 0,
+    "tags": []
+   }
+  },
+  "tags_mais_usadas": [
+   [
+    "PLANTAS ORNAMENTAIS",
+    5
+   ],
+   [
+    "BUQUES",
+    4
+   ],
+   [
+    "ALEATORIO",
+    3
+   ],
+   [
+    "FORRAÇÃO",
+    2
+   ],
+   [
+    "FRUTÍFERAS",
+    1
+   ],
+   [
+    "CEDROS",
+    1
+   ],
+   [
+    "TERRA / SUBSTRATO",
+    1
+   ],
+   [
+    "ORÇAMENTO DE JARDIM",
+    1
+   ],
+   [
+    "PALMEIRA",
+    1
+   ],
+   [
+    "FLOR DE PRESENTE",
+    1
+   ]
+  ],
+  "sem_tag_de_tipo": [
+   {
+    "vendedor": "Edimar",
+    "cliente": "Silvana Mores",
+    "telefone": "5542984232349",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": [
+     "FORRAÇÃO",
+     "GRAMA"
+    ]
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "5542999352757",
+    "telefone": "5542999352757",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Douglas",
+    "cliente": "Josi",
+    "telefone": "5542999311374",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Edimar",
+    "cliente": ".",
+    "telefone": "5542991650305",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": [
+     "GRAMA"
+    ]
+   },
+   {
+    "vendedor": "Edimar",
+    "cliente": "Angélica",
+    "telefone": "5542999885607",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": [
+     "FRUTÍFERAS"
+    ]
+   },
+   {
+    "vendedor": "Douglas",
+    "cliente": "celso motoboy",
+    "telefone": "5542999729366",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Edimar",
+    "cliente": "Célia M laroca",
+    "telefone": "5542984036993",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": [
+     "EUCALIPTO",
+     "SORTEIO RADIO"
+    ]
+   },
+   {
+    "vendedor": "Edimar",
+    "cliente": "Gii",
+    "telefone": "5542998152371",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": [
+     "GRAMA"
+    ]
+   },
+   {
+    "vendedor": "Luana",
+    "cliente": "SILTON JOSE",
+    "telefone": "554299931815",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Edimar",
+    "cliente": "CEZAR JUNIOR EGWAR",
+    "telefone": "5542991363482",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Luana",
+    "cliente": "dirceu de paula",
+    "telefone": "5542999233764",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Edimar",
+    "cliente": "Alisson Da Silva",
+    "telefone": "5542998215727",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Edimar",
+    "cliente": "Vivi",
+    "telefone": "554299362121",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": [
+     "ARVORES DE SOMBRA"
+    ]
+   },
+   {
+    "vendedor": "Edimar",
+    "cliente": "Ricardo Grama",
+    "telefone": "5542984285408",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Douglas",
+    "cliente": "TIM Empresa",
+    "telefone": "5581997923454",
+    "coluna": "Atendimento Inicial",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Edimar",
+    "cliente": "Valdemilson Santos",
+    "telefone": "5542998439460",
+    "coluna": "Atendimento de Vendedores",
+    "tag_do_contato": [
+     "GRAMA"
+    ]
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "Miryelly .",
+    "telefone": "5542998002437",
+    "coluna": "Atendimento de Vendedores",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "Marli Burnath",
+    "telefone": "5542984221901",
+    "coluna": "Atendimento de Vendedores",
+    "tag_do_contato": [
+     "QUALIFICADO"
+    ]
+   },
+   {
+    "vendedor": "Douglas",
+    "cliente": "Jessica Winklam",
+    "telefone": "5542998533092",
+    "coluna": "Atendimento de Vendedores",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "Iris -  Grupo Flora",
+    "telefone": "5519991126313",
+    "coluna": "Atendimento de Vendedores",
+    "tag_do_contato": [
+     "BUQUES"
+    ]
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "João Da Silva",
+    "telefone": "5542999599954",
+    "coluna": "Atendimento de Vendedores",
+    "tag_do_contato": [
+     "QUALIFICADO",
+     "BUQUES"
+    ]
+   },
+   {
+    "vendedor": "Douglas",
+    "cliente": "Miguel Angelo Kolodziejski",
+    "telefone": "5542999702997",
+    "coluna": "Atendimento de Vendedores",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "Lu Andrade",
+    "telefone": "5542998583134",
+    "coluna": "Atendimento de Vendedores",
+    "tag_do_contato": [
+     "BUQUES",
+     "CLIENTE VEIO ATÉ A LOJA"
+    ]
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "Rafael",
+    "telefone": "5542998033894",
+    "coluna": "Atendimento de Vendedores",
+    "tag_do_contato": [
+     "QUALIFICADO",
+     "BUQUES"
+    ]
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "João Gabriel Bacil",
+    "telefone": "5542998560055",
+    "coluna": "Atendimento de Vendedores",
+    "tag_do_contato": [
+     "BUQUES"
+    ]
+   },
+   {
+    "vendedor": "Douglas",
+    "cliente": "João Vitor",
+    "telefone": "5542984392166",
+    "coluna": "Atendimento de Vendedores",
+    "tag_do_contato": [
+     "PLANTAS ORNAMENTAIS"
+    ]
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "Brenda",
+    "telefone": "5542999890970",
+    "coluna": "Follow-up 1",
+    "tag_do_contato": [
+     "FORRAÇÃO"
+    ]
+   },
+   {
+    "vendedor": "Douglas",
+    "cliente": "Julio Cesar Mazur",
+    "telefone": "5542998547620",
+    "coluna": "Venda Efetivada",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Edimar",
+    "cliente": "Arykelli Fernandes",
+    "telefone": "5542999899562",
+    "coluna": "Venda Efetivada",
+    "tag_do_contato": [
+     "GRAMA",
+     "GRAMA"
+    ]
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "João Andrey Filus",
+    "telefone": "5542999223153",
+    "coluna": "Venda Efetivada",
+    "tag_do_contato": [
+     "BUQUES",
+     "CLIENTE VEIO ATÉ A LOJA"
+    ]
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "5519994575974",
+    "telefone": "5519994575974",
+    "coluna": "Não Comercial",
+    "tag_do_contato": [
+     "BUQUES"
+    ]
+   },
+   {
+    "vendedor": "Edimar",
+    "cliente": "Viveiro Lupapsi Teixiera Atacado",
+    "telefone": "5542998758766",
+    "coluna": "Não Comercial",
+    "tag_do_contato": [
+     "FRUTÍFERAS"
+    ]
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "Maria Rosa Dos Santos",
+    "telefone": "5542998483607",
+    "coluna": "Não Comercial",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "Carine Sniezko",
+    "telefone": "5542999403642",
+    "coluna": "Não Comercial",
+    "tag_do_contato": [
+     "CLIENTE VEIO ATÉ A LOJA"
+    ]
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "Carine Sniezko",
+    "telefone": "5542999403642",
+    "coluna": "Não Comercial",
+    "tag_do_contato": [
+     "CLIENTE VEIO ATÉ A LOJA"
+    ]
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "Luciane Pires",
+    "telefone": "5542998247566",
+    "coluna": "Não Comercial",
+    "tag_do_contato": []
+   },
+   {
+    "vendedor": "Carine",
+    "cliente": "Beatriz Oliveira Arranjo",
+    "telefone": "5542999018350",
+    "coluna": "Incógnita",
+    "tag_do_contato": [
+     "BUQUES"
+    ]
+   }
+  ],
+  "tag_paisagismo_existe": false
+ },
+ "s8_carga": {
+  "ativos": 314,
+  "por_vendedor": [
+   [
+    "Edimar",
+    116
+   ],
+   [
+    "Douglas",
+    93
+   ],
+   [
+    "Carine",
+    47
+   ],
+   [
+    "Jaqueline",
+    38
+   ],
+   [
+    "Fernando",
+    11
+   ],
+   [
+    "Luana",
+    7
+   ],
+   [
+    "sem dono",
+    1
+   ],
+   [
+    "user 12107",
+    1
+   ]
+  ],
+  "serie": {
+   "21/10": {
+    "Edimar": 72,
+    "Carine": 26,
+    "Douglas": 15,
+    "sem dono": 1,
+    "Fernando": 9,
+    "Luana": 3,
+    "Jaqueline": 2
+   },
+   "22/10": {
+    "Carine": 38,
+    "Douglas": 26,
+    "Edimar": 80,
+    "Luana": 10,
+    "Fernando": 6,
+    "sem dono": 1,
+    "Jaqueline": 2
+   },
+   "23/10": {
+    "Carine": 41,
+    "Edimar": 88,
+    "Douglas": 30,
+    "Luana": 1,
+    "Fernando": 6,
+    "sem dono": 1,
+    "Jaqueline": 2
+   },
+   "26/10": {
+    "Douglas": 44,
+    "Carine": 32,
+    "Edimar": 101,
+    "Luana": 6,
+    "Fernando": 9,
+    "sem dono": 1,
+    "Jaqueline": 2
+   },
+   "27/10": {
+    "Edimar": 96,
+    "Carine": 28,
+    "Douglas": 31,
+    "Luana": 10,
+    "Fernando": 10,
+    "sem dono": 1,
+    "Jaqueline": 2
+   },
+   "28/10": {
+    "Carine": 46,
+    "Edimar": 91,
+    "Fernando": 12,
+    "Douglas": 38,
+    "Luana": 10,
+    "sem dono": 1,
+    "Jaqueline": 2
+   },
+   "29/10": {
+    "Carine": 59,
+    "Edimar": 86,
+    "Douglas": 37,
+    "Luana": 15,
+    "Fernando": 14,
+    "sem dono": 2,
+    "Jaqueline": 2
+   },
+   "30/10": {
+    "Carine": 69,
+    "Douglas": 47,
+    "Edimar": 104,
+    "Luana": 11,
+    "Fernando": 14,
+    "sem dono": 2,
+    "Jaqueline": 2
+   },
+   "02/11": {
+    "Edimar": 104,
+    "Fernando": 21,
+    "Douglas": 28,
+    "Carine": 43,
+    "Luana": 8
+   },
+   "03/11": {
+    "Douglas": 39,
+    "Fernando": 12,
+    "Carine": 36,
+    "Edimar": 126,
+    "Luana": 12
+   },
+   "04/11": {
+    "Luana": 11,
+    "Carine": 41,
+    "Edimar": 64,
+    "Douglas": 48,
+    "Fernando": 9
+   },
+   "05/11": {
+    "Douglas": 56,
+    "Carine": 37,
+    "Edimar": 71,
+    "Luana": 15,
+    "Fernando": 15,
+    "Jaqueline": 3
+   },
+   "06/11": {
+    "Carine": 45,
+    "Edimar": 77,
+    "Douglas": 62,
+    "Fernando": 17,
+    "Luana": 19,
+    "sem dono": 1,
+    "Jaqueline": 4
+   },
+   "09/11": {
+    "Douglas": 72,
+    "Edimar": 76,
+    "Jaqueline": 7,
+    "Carine": 37,
+    "Luana": 9,
+    "Fernando": 24
+   },
+   "10/11": {
+    "Carine": 34,
+    "Fernando": 20,
+    "Edimar": 83,
+    "Douglas": 73,
+    "Luana": 10,
+    "Jaqueline": 3,
+    "sem dono": 4,
+    "user 12107": 1
+   },
+   "11/11": {
+    "Carine": 24,
+    "Edimar": 70,
+    "Douglas": 48,
+    "Fernando": 25,
+    "sem dono": 9,
+    "Luana": 9,
+    "Jaqueline": 3,
+    "user 12107": 1
+   },
+   "12/11": {
+    "Jaqueline": 8,
+    "Carine": 26,
+    "Douglas": 30,
+    "Edimar": 69,
+    "Fernando": 29,
+    "sem dono": 11,
+    "Luana": 9,
+    "user 12107": 1
+   },
+   "13/11": {
+    "Carine": 26,
+    "Edimar": 76,
+    "Douglas": 32,
+    "Jaqueline": 12,
+    "Fernando": 20,
+    "sem dono": 11,
+    "Luana": 3,
+    "user 12107": 1
+   },
+   "16/11": {
+    "Jaqueline": 19,
+    "Fernando": 15,
+    "Edimar": 81,
+    "Carine": 19,
+    "sem dono": 1,
+    "Douglas": 29
+   },
+   "17/11": {
+    "Edimar": 76,
+    "Carine": 26,
+    "Douglas": 26,
+    "Fernando": 14,
+    "Jaqueline": 21,
+    "sem dono": 1
+   },
+   "18/11": {
+    "Carine": 42,
+    "Edimar": 78,
+    "Jaqueline": 16,
+    "Douglas": 24,
+    "Fernando": 14
+   },
+   "19/11": {
+    "Edimar": 79,
+    "Jaqueline": 27,
+    "Carine": 40,
+    "Douglas": 30,
+    "sem dono": 5,
+    "Fernando": 16
+   },
+   "23/11": {
+    "Jaqueline": 54,
+    "Douglas": 26,
+    "Edimar": 69,
+    "Carine": 28,
+    "Fernando": 15,
+    "Luana": 1
+   },
+   "24/11": {
+    "Jaqueline": 42,
+    "Carine": 36,
+    "Edimar": 69,
+    "Douglas": 24,
+    "Luana": 2,
+    "Fernando": 17
+   },
+   "25/11": {
+    "Carine": 22,
+    "Fernando": 23,
+    "sem dono": 1,
+    "Douglas": 21,
+    "Edimar": 85,
+    "Jaqueline": 38,
+    "Luana": 8
+   },
+   "26/11": {
+    "Edimar": 89,
+    "Jaqueline": 36,
+    "Carine": 32,
+    "Douglas": 17,
+    "Fernando": 25,
+    "Luana": 4,
+    "sem dono": 1
+   },
+   "27/11": {
+    "Edimar": 103,
+    "Carine": 49,
+    "Jaqueline": 39,
+    "Fernando": 20,
+    "Luana": 5,
+    "Douglas": 9,
+    "sem dono": 1
+   },
+   "30/11": {
+    "Carine": 43,
+    "Jaqueline": 41,
+    "Edimar": 94,
+    "Fernando": 15,
+    "Douglas": 12,
+    "Luana": 1,
+    "sem dono": 1
+   },
+   "01/12": {
+    "Carine": 31,
+    "Jaqueline": 51,
+    "Edimar": 62,
+    "Douglas": 15,
+    "Fernando": 14,
+    "Luana": 1,
+    "sem dono": 1
+   },
+   "02/12": {
+    "Edimar": 74,
+    "Jaqueline": 68,
+    "Carine": 43,
+    "Fernando": 20,
+    "user 12107": 1,
+    "Douglas": 14,
+    "Luana": 1,
+    "sem dono": 1
+   },
+   "03/12": {
+    "Carine": 50,
+    "Edimar": 75,
+    "Jaqueline": 90,
+    "Fernando": 21,
+    "Luana": 5,
+    "user 12107": 1,
+    "Douglas": 14,
+    "sem dono": 1
+   },
+   "04/12": {
+    "Edimar": 81,
+    "Douglas": 36,
+    "Jaqueline": 97,
+    "Fernando": 26,
+    "Carine": 40,
+    "Luana": 7,
+    "user 12107": 1,
+    "sem dono": 1
+   },
+   "07/12": {
+    "Carine": 34,
+    "Jaqueline": 83,
+    "Douglas": 47,
+    "Edimar": 93,
+    "Fernando": 37,
+    "Luana": 3,
+    "user 12107": 1,
+    "sem dono": 1
+   },
+   "08/12": {
+    "Carine": 32,
+    "Edimar": 96,
+    "Douglas": 64,
+    "Jaqueline": 61,
+    "Fernando": 39,
+    "Luana": 2,
+    "user 12107": 1,
+    "sem dono": 1
+   },
+   "09/12": {
+    "Jaqueline": 54,
+    "Luana": 5,
+    "Edimar": 93,
+    "Douglas": 69,
+    "Carine": 31,
+    "Fernando": 42,
+    "user 12107": 1,
+    "sem dono": 1
+   },
+   "10/12": {
+    "Jaqueline": 56,
+    "Carine": 33,
+    "Edimar": 75,
+    "Douglas": 78,
+    "Luana": 9,
+    "Fernando": 43,
+    "user 12107": 1,
+    "sem dono": 1
+   },
+   "11/12": {
+    "Carine": 29,
+    "Douglas": 80,
+    "Edimar": 70,
+    "Luana": 11,
+    "Jaqueline": 53,
+    "Fernando": 22,
+    "user 12107": 1,
+    "sem dono": 1
+   },
+   "14/12": {
+    "Douglas": 84,
+    "Luana": 3,
+    "Jaqueline": 60,
+    "Carine": 25,
+    "Edimar": 71,
+    "Fernando": 23,
+    "user 12107": 1,
+    "sem dono": 1
+   },
+   "15/12": {
+    "Jaqueline": 77,
+    "Carine": 32,
+    "Douglas": 100,
+    "Edimar": 66,
+    "Fernando": 24,
+    "Luana": 4,
+    "user 12107": 1,
+    "sem dono": 1
+   },
+   "16/12": {
+    "Jaqueline": 92,
+    "Carine": 55,
+    "Douglas": 94,
+    "Edimar": 82,
+    "Fernando": 29,
+    "sem dono": 1,
+    "Luana": 4,
+    "user 12107": 1
+   },
+   "17/12": {
+    "Jaqueline": 87,
+    "Douglas": 135,
+    "Carine": 62,
+    "Edimar": 97,
+    "Fernando": 29,
+    "sem dono": 1,
+    "Luana": 4,
+    "user 12107": 1
+   },
+   "18/12": {
+    "Edimar": 98,
+    "Jaqueline": 72,
+    "Carine": 47,
+    "Douglas": 159,
+    "Luana": 3,
+    "Fernando": 16,
+    "sem dono": 1,
+    "user 12107": 1
+   },
+   "21/12": {
+    "Carine": 47,
+    "Edimar": 116,
+    "Douglas": 93,
+    "Luana": 7,
+    "Fernando": 11,
+    "Jaqueline": 38,
+    "sem dono": 1,
+    "user 12107": 1
+   }
+  }
+ },
+ "edicao": 44
+}
