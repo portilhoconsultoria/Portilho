@@ -13,3 +13,12 @@
 5. Pasta do Drive: retirar o e-mail dele.
 6. Decidir o destino dos 16 fluxos "[MIGRADO]" (desligados) e conferir as 8 edições em fluxos ativos de 21/12.
 7. Combinar com o Fernando que liberar acesso ao CRM passa pelo Jhonatan (o usuário 15950 foi reativado por um administrador da Verdes).
+
+## Atualização 23/12
+- **Chave da API 2230 "teste-automacao"** (criada em 10/12, no período do Glívan, sem uso em fluxo da Verdes): revogada em 23/12.
+- **Token do SIGECLOUD:** renovado pela Luana (token novo com o Jhonatan).
+- **Grupo "CRM - Verdes Plantas":** Glívan removido pelo Jhonatan.
+- **Hostinger:** nunca teve acesso (Jhonatan).
+- **Drive:** nenhum arquivo ou pasta do Jhonatan aparece compartilhado com ele (busca por compartilhamento externo e por link); o conector do Drive também não remove acessos, só adiciona.
+- Seguem ativas e fora do escopo do Glívan: chave 2163 "Roteamento Meta" (a que termina em "4_ms", usada pelo fluxo 13523 — trocar antes de revogar), 2155 "Maraketing - Nexus" e 2188 "CHAT FERNANDO" (de 03 e 07/12).
+- **Kit:** o botão "Sair da personificação" virou ícone (layout de 23/12); `pers.js` passou a clicá-lo pelo rótulo. A conta tinha ficado presa em 7078 e foi devolvida a 7061.

@@ -40,7 +40,7 @@ def ts(s):
 
 # Feriados em que a loja não atendeu (medido: nenhuma mensagem de vendedor no dia). O relógio não corre neles.
 # 20/11/2026 (Consciência Negra): 65 mensagens de clientes, 0 de vendedor — medido em 24/11/2026.
-FERIADOS = {"2026-11-20"}
+FERIADOS = {"2026-11-20", "2026-12-25", "2026-12-31", "2027-01-01"}  # recesso de fim de ano (Fernando, 21/12): 25 e 26/12, 31/12, 1 e 2/01
 
 
 def util(d):

@@ -72,6 +72,11 @@ async function unpersonify(page) {
     const b = page.getByRole('button', { name: nome });
     if (await b.count()) { await b.first().click(); await page.waitForTimeout(5000); break; }
   }
+  // layout de 23/12: "Sair da personificação" virou botão só de ícone (aria-label), no rodapé da barra lateral
+  if ((await page.evaluate(() => JSON.parse(localStorage.getItem('user')).company.id)) !== 7061) {
+    await page.evaluate(() => { const b = document.querySelector('button[aria-label="Sair da personificação"]'); if (b) { b.scrollIntoView(); b.click(); } });
+    await page.waitForTimeout(8000);
+  }
   return page.evaluate(() => JSON.parse(localStorage.getItem('user')).company.id);
 }
 module.exports = { personify, unpersonify, login };
