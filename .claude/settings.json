@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash ferramentas/tpr-tr/publicar.sh *)",
+      "Bash(bash /home/user/Portilho/ferramentas/tpr-tr/publicar.sh *)"
+    ]
+  }
+}
