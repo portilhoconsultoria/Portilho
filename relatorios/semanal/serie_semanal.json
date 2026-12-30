@@ -419,5 +419,62 @@
    "follow_up_valor": 9737.61
   },
   "nota": "semana curta pelo recesso; Douglas fora da triagem (13% dos novos); rodízio 53/36/11; Jaqueline sem novos em 21 e 23/12; follow-up abaixo de metade do valor pela 1ª vez em 4 semanas"
+ },
+ "2026-12-26": {
+  "n": 11,
+  "periodo": "sábado a quarta (recesso em 26/12 e de 31/12 a 02/01; 3 dias úteis)",
+  "atendimentos_novos": 196,
+  "encerramentos": 296,
+  "por_acoes": 296,
+  "incognita": 27,
+  "vendas_ok": 82,
+  "vendas_cards": 83,
+  "valor_vendas": 16222.85,
+  "valor_vendas_dono": 0,
+  "vendas_repetidas_min": 5,
+  "valor_repetido_min": 1636.0,
+  "vendas_sem_conversa_na_semana": 30,
+  "valor_sem_conversa_na_semana": 6322.24,
+  "perdas": 148,
+  "perdas_com_motivo": 148,
+  "tpr_mediana_min": 24.5,
+  "tpr_p90_min": 146,
+  "tpr_sem_resposta": 32,
+  "tr_mediana_min": 3.5,
+  "agendamentos_criados": 27,
+  "agendamentos_enviados": 10,
+  "fu2_com_agenda_sexta": [
+   38,
+   54
+  ],
+  "fu1_com_agenda_sexta": [
+   2,
+   9
+  ],
+  "notas": 23,
+  "tags_iniciados": 196,
+  "tags_com_tipo": 64,
+  "carteira_ativa_fim": 206,
+  "entrada_rodizio": {
+   "Carine": 85,
+   "Douglas": 56,
+   "Edimar": 38,
+   "Fernando": 9,
+   "Luana": 4,
+   "Jaqueline": 2
+  },
+  "coorte_vendas": 41,
+  "coorte_aberto": 95,
+  "a1_lista_media_pct": 46,
+  "excecoes_coordenador_pct": 78,
+  "contatos_2_cards": 6,
+  "ciclo": {
+   "vendas": 84,
+   "valor": 16920.85,
+   "mediana_h": 119.5,
+   "follow_up_vendas": 19,
+   "follow_up_valor": 3951.0
+  },
+  "nota": "semana de 3 dias úteis; Edimar limpou a carteira (151→94) e registrou vendas de dezembro na quarta (2 repetidas); Carine com 3 vendas repetidas por card de pós-venda; Jaqueline sem mensagens a clientes; rodízio 68/30/2; FU2 70% agendado (recorde)"
  }
 }
